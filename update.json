@@ -1,18 +1,18 @@
 {
- "version": "2.17.0",
- "code": 26,
+ "version": "2.17.1",
+ "code": 27,
  "notes": {
-  "de": "Schneller: Senderlisten mit vielen Tausend Sendern blättern bis zu zehnmal schneller, der Start ist kürzer, und auf Fire TV Sticks schaltet Kinovar teure Effekte automatisch ab (Einstellungen → Darstellung). Knöpfe: OK zeigt im Player jetzt immer Zurückspulen, Start/Pause, Stopp und Vorspulen, auch im Live-TV. Die Senderliste kommt mit OK lange halten oder über den Knopf „Senderliste“. Archiv: Kinovar erkennt das Archiv des Anbieters jetzt wie OTT Player, auch wenn es nur im Kopf der Liste steht oder nur die Tage angegeben sind. Die Listen werden dafür einmal neu eingelesen.",
-  "en": "Faster: channel lists with many thousands of channels scroll up to ten times faster, start-up is shorter, and on Fire TV sticks Kinovar turns off costly effects automatically (Settings → Display). Buttons: in the player OK now always shows rewind, play/pause, stop and fast forward, also in live TV. The channel list opens with a long OK press or the “Channel list” button. Archive: Kinovar now detects the provider archive like OTT Player, also when it is only stated in the playlist header or only the days are given. Lists are re-read once for this.",
-  "ru": "Быстрее: списки из многих тысяч каналов листаются до десяти раз быстрее, запуск короче, а на Fire TV Stick Kinovar сам отключает тяжёлые эффекты (Настройки → Отображение). Кнопки: OK в плеере теперь всегда показывает назад, пуск/пауза, стоп и вперёд, в том числе в эфире. Список каналов — долгим нажатием OK или кнопкой «Список каналов». Архив: Kinovar теперь распознаёт архив провайдера как OTT Player, даже если он указан только в заголовке списка или указаны только дни. Для этого списки один раз перечитываются."
+  "de": "Edem/iLook: Kinovar erkennt Edem-Listen jetzt und nutzt deren Archiv wie OTT Player (utc/lutc). Damit springt Links mehrere Stunden zurück, auch ohne den Sender vorher geschaut zu haben, und die Programmübersicht zeigt vergangene Sendungen. Bei Sendern mit Archiv des Anbieters lädt Kinovar den Sender nicht mehr doppelt, das behebt Ruckeln und Abbrüche. Die Listen werden dafür einmal neu eingelesen.",
+  "en": "Edem/iLook: Kinovar now detects Edem lists and uses their archive like OTT Player (utc/lutc). Left now jumps back several hours even without having watched the channel, and the guide shows past programmes. For channels with a provider archive Kinovar no longer loads the channel twice, which fixes stuttering and drop-outs. Lists are re-read once for this.",
+  "ru": "Edem/iLook: Kinovar теперь распознаёт списки Edem и использует их архив, как OTT Player (utc/lutc). Кнопка влево перематывает на несколько часов назад, даже если канал раньше не смотрели, а в программе видны прошедшие передачи. Для каналов с архивом провайдера Kinovar больше не загружает канал дважды — это убирает подтормаживания и обрывы. Для этого списки один раз перечитываются."
  },
  "android": {
   "size": 2214770,
-  "sha256": "775e4a2df9faca8cfff24f8011b0f89b760bbc4948b65d0ce8069248bc92a1a3",
+  "sha256": "6a5d0d87b78ee58ebfc165c5ad746842b4e711e02310bf9c3920f8912618d8bf",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.17.0/Kinovar-2.17.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.17.1/Kinovar-2.17.1.apk"
   ]
  }
 }
