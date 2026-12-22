@@ -1,0 +1,29 @@
+name: Playlisten prüfen
+# Täglich: Listen suchen, Stichproben testen, playlisten.json erneuern. Von Hand: Actions > Playlisten prüfen > Run workflow
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: playlisten
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pycountry
+      - name: Listen prüfen
+        run: python3 bot/playlisten.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Speichern
+        run: |
+          git diff --quiet -- playlisten.json bot/stand.json && exit 0
+          git config user.name "Kinovar-Playlist-Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlisten.json bot/stand.json
+          git commit -m "Playlisten geprüft $(date +%F)"
+          git push
