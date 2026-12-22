@@ -1,18 +1,18 @@
 {
- "version": "2.5.0",
- "code": 11,
+ "version": "2.6.0",
+ "code": 12,
  "notes": {
-  "de": "Neu: „Filme & TV“ für eigene Portale (JSON, XML, M3U), mit Kacheln bei Postern. Einfacher Modus mit nur Live-TV und Filme & TV und großer Schrift. Auf Russisch ist jetzt alles übersetzt.",
-  "en": "New: “Movies & TV” for your own portals (JSON, XML, M3U), with tiles for posters. Simple mode with only live TV and Movies & TV and large text. Everything is now translated into Russian.",
-  "ru": "Новое: «Фильмы и ТВ» для своих порталов (JSON, XML, M3U), с плитками для постеров. Простой режим: только телеканалы и «Фильмы и ТВ», крупный шрифт. Всё переведено на русский."
+  "de": "Updates kommen jetzt von selbst: Kinovar prüft gleich beim Start, lädt die neue Version im Hintergrund und fragt dann einmal „Jetzt installieren“. Danach öffnet sich die App wieder.",
+  "en": "Updates now arrive on their own: Kinovar checks right at start, downloads the new version in the background and then asks once “Install now”. The app reopens afterwards.",
+  "ru": "Обновления теперь приходят сами: Kinovar проверяет их сразу при запуске, скачивает новую версию в фоне и один раз спрашивает «Установить сейчас». После этого приложение откроется снова."
  },
  "android": {
   "size": 1898749,
-  "sha256": "d9093b70f20a067435b092fe0eff4f07e180acca9ad6a7682f25eef2b84d6b42",
+  "sha256": "662988e6b631ce0bb00af8be00c51f5c1670aad0b5396cb07760474b9719da10",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.5.0/Kinovar-2.5.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.6.0/Kinovar-2.6.0.apk"
   ]
  }
 }
