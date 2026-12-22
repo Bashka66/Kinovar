@@ -1,18 +1,18 @@
 {
- "version": "2.14.0",
- "code": 21,
+ "version": "2.15.0",
+ "code": 22,
  "notes": {
-  "de": "Zeitpuffer: Ab dem Umschalten speichert Kinovar den Sender auf dem Gerät mit. Mit Links spulst du bis zu dem Moment zurück, in dem du eingeschaltet hast, auch bei Sendern ohne Replay. Standard 1 Stunde, einstellbar unter Einstellungen → Zeitpuffer zum Zurückspulen. Bei TS-Sendern holt Kinovar den Stream dafür nur einmal vom Anbieter. Mit eingeschaltetem Archiv lässt sich jetzt auch die laufende Sendung von Anfang an ansehen.",
-  "en": "Time-shift buffer: from the moment you switch to a channel, Kinovar records it on the device. Press Left to rewind back to when you switched, even on channels without replay. Default 1 hour, adjustable under Settings → Time-shift buffer for rewinding. For TS channels Kinovar fetches the stream only once from the provider. With the archive on, the current programme can now be watched from its start.",
-  "ru": "Буфер: с момента переключения Kinovar записывает канал на устройство. Кнопкой влево можно перемотать назад до момента переключения, даже на каналах без повтора. По умолчанию 1 час, настраивается в Настройки → Буфер для перемотки назад. Для TS-каналов Kinovar получает поток от провайдера только один раз. При включённом архиве текущую передачу теперь можно смотреть с начала."
+  "de": "Lampa läuft jetzt wie in der eigenen Lampa-App: Unter Mediathek die Adresse https://lampa.mx hinzufügen und öffnen. Kinovar erkennt Lampa, Erweiterungen funktionieren, Videos laufen im Kinovar-Player mit Weiterschauen und nächster Folge, danach geht es zurück zu Lampa. Menütaste: Kinovar-Menü.",
+  "en": "Lampa now runs like in its own Android app: add https://lampa.mx under Media library and open it. Kinovar detects Lampa, plugins work, videos play in the Kinovar player with resume and next episode, then you return to Lampa. Menu key: Kinovar menu.",
+  "ru": "Lampa теперь работает как в собственном приложении: добавьте https://lampa.mx в Медиатеке и откройте. Kinovar распознаёт Lampa, плагины работают, видео идут в плеере Kinovar с продолжением просмотра и следующей серией, затем возврат в Lampa. Кнопка меню: меню Kinovar."
  },
  "android": {
-  "size": 1935750,
-  "sha256": "26f2e0fa12dc3f707ba8dc2b59382a1216d41f045c8d62b4d7b8f960706b3566",
+  "size": 1939846,
+  "sha256": "312ca2a172f836fe7ff6f8b16ce9bbec0a4df5e933f0ccb5d6a82152b3f3de4c",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.14.0/Kinovar-2.14.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.15.0/Kinovar-2.15.0.apk"
   ]
  }
 }
