@@ -118,6 +118,7 @@ def main():
     hb = sys.argv[sys.argv.index('--handbuch') + 1] if '--handbuch' in sys.argv else os.path.join(HIER, 'eigene.json')
     heute = datetime.date.today().isoformat()
     stand = json.load(open(STAND)) if os.path.exists(STAND) else {}
+    erster = not stand  # beim allerersten Lauf ist nichts neu
     aus, bericht = [], []
     alle = eigene(hb) + kandidaten()
     def eins(k):
@@ -128,7 +129,7 @@ def main():
         except Exception as e: return k, [], False, None, str(e)[:120]
     with cf.ThreadPoolExecutor(6) as ex: erg = list(ex.map(eins, alle))
     for k, l, epg, ok, fehler in erg:
-        st = stand.setdefault(k['id'], {'seit': heute, 'fehlschlaege': 0})
+        st = stand.setdefault(k['id'], {'seit': '2000-01-01' if erster else heute, 'fehlschlaege': 0})
         if fehler or len(l) < 3:
             st['fehlschlaege'] += 1; bericht.append(f"{k['id']}: nicht erreichbar ({fehler or 'zu wenige Sender'}), {st['fehlschlaege']}. Mal")
             # Drei Fehlschläge in Folge: raus. Vorher bleibt die letzte gute Fassung stehen.
@@ -139,7 +140,7 @@ def main():
             bericht.append(f"{k['id']}: nur {ok} % der Stichprobe erreichbar, ausgeblendet"); continue
         o = {'id': k['id'], 'name': k['name'], 'info': k['info'] or {}, 'url': k['url'], 'count': len(l), 'epg': epg, 'lang': k['lang'], 'land': k['land'], 'rang': k['rang'], 'geprueft': heute}
         if ok is not None: o['ok'] = ok
-        if (datetime.date.fromisoformat(heute) - datetime.date.fromisoformat(st['seit'])).days < NEU_TAGE and k['rang'] >= 10 and len(stand) > len(alle) // 2: o['neu'] = True
+        if (datetime.date.fromisoformat(heute) - datetime.date.fromisoformat(st['seit'])).days < NEU_TAGE and k['rang'] >= 10: o['neu'] = True
         st['zuletzt'] = o; aus.append(o)
         bericht.append(f"{k['id']}: {len(l)} Sender" + (f", {ok} % erreichbar" if ok is not None else '') + (', mit Programm' if epg else ''))
     aus.sort(key=lambda o: (o['rang'], o['name'].get('de', '')))

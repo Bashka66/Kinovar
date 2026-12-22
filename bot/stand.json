@@ -1,7 +1,7 @@
 {
  "de-alle": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 315,
    "epg": false,
@@ -24,7 +24,7 @@
  },
  "de-haupt": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 47,
    "epg": false,
@@ -47,7 +47,7 @@
  },
  "de-radio": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 362,
    "epg": false,
@@ -66,7 +66,7 @@
  },
  "ft-albania": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 17,
    "epg": true,
@@ -85,11 +85,11 @@
  },
  "ft-andorra": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-argentina": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 26,
    "epg": true,
@@ -108,7 +108,7 @@
  },
  "ft-armenia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 3,
    "epg": true,
@@ -127,7 +127,7 @@
  },
  "ft-australia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 26,
    "epg": true,
@@ -146,7 +146,7 @@
  },
  "ft-austria": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 9,
    "epg": true,
@@ -165,7 +165,7 @@
  },
  "ft-azerbaijan": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 11,
    "epg": true,
@@ -184,7 +184,7 @@
  },
  "ft-belgium": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 10,
    "epg": true,
@@ -203,7 +203,7 @@
  },
  "ft-bosnia_and_herzegovina": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 11,
    "epg": true,
@@ -222,7 +222,7 @@
  },
  "ft-brazil": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 11,
    "epg": true,
@@ -241,7 +241,7 @@
  },
  "ft-bulgaria": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 7,
    "epg": true,
@@ -260,11 +260,11 @@
  },
  "ft-business": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-canada": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 20,
    "epg": true,
@@ -283,11 +283,11 @@
  },
  "ft-chad": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-chile": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 26,
    "epg": true,
@@ -306,7 +306,7 @@
  },
  "ft-china": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 21,
    "epg": true,
@@ -325,7 +325,7 @@
  },
  "ft-costa_rica": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 7,
    "epg": true,
@@ -344,7 +344,7 @@
  },
  "ft-croatia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 19,
    "epg": true,
@@ -363,7 +363,7 @@
  },
  "ft-cyprus": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 7,
    "epg": true,
@@ -382,7 +382,7 @@
  },
  "ft-czech_republic": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 27,
    "epg": true,
@@ -401,7 +401,7 @@
  },
  "ft-denmark": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 12,
    "epg": true,
@@ -420,19 +420,19 @@
  },
  "ft-documentaries_ar": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-documentaries_en": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-dominican_republic": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-egypt": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 12,
    "epg": true,
@@ -451,7 +451,7 @@
  },
  "ft-estonia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 8,
    "epg": true,
@@ -470,11 +470,11 @@
  },
  "ft-faroe_islands": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-finland": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 29,
    "epg": true,
@@ -493,7 +493,7 @@
  },
  "ft-france": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 34,
    "epg": true,
@@ -512,7 +512,7 @@
  },
  "ft-georgia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 11,
    "epg": true,
@@ -531,7 +531,7 @@
  },
  "ft-germany": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 35,
    "epg": true,
@@ -550,7 +550,7 @@
  },
  "ft-greece": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 61,
    "epg": true,
@@ -569,11 +569,11 @@
  },
  "ft-greenland": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-hong_kong": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 5,
    "epg": true,
@@ -592,7 +592,7 @@
  },
  "ft-hungary": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 86,
    "epg": true,
@@ -611,7 +611,7 @@
  },
  "ft-iceland": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 3,
    "epg": true,
@@ -630,7 +630,7 @@
  },
  "ft-india": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 41,
    "epg": true,
@@ -649,7 +649,7 @@
  },
  "ft-indonesia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 3,
    "epg": true,
@@ -668,7 +668,7 @@
  },
  "ft-iran": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 26,
    "epg": true,
@@ -687,7 +687,7 @@
  },
  "ft-iraq": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 15,
    "epg": true,
@@ -706,7 +706,7 @@
  },
  "ft-ireland": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 18,
    "epg": true,
@@ -725,7 +725,7 @@
  },
  "ft-israel": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 8,
    "epg": true,
@@ -744,7 +744,7 @@
  },
  "ft-italy": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 440,
    "epg": true,
@@ -763,7 +763,7 @@
  },
  "ft-japan": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 21,
    "epg": true,
@@ -783,7 +783,7 @@
  },
  "ft-kazakhstan": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 3,
    "epg": true,
@@ -802,7 +802,7 @@
  },
  "ft-kenya": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 5,
    "epg": true,
@@ -821,7 +821,7 @@
  },
  "ft-korea": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 22,
    "epg": true,
@@ -840,11 +840,11 @@
  },
  "ft-kosovo": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-latvia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 5,
    "epg": true,
@@ -864,7 +864,7 @@
  },
  "ft-lebanon": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 15,
    "epg": true,
@@ -884,7 +884,7 @@
  },
  "ft-lithuania": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 10,
    "epg": true,
@@ -904,7 +904,7 @@
  },
  "ft-luxembourg": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 3,
    "epg": true,
@@ -924,7 +924,7 @@
  },
  "ft-macau": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 5,
    "epg": true,
@@ -944,7 +944,7 @@
  },
  "ft-malta": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 3,
    "epg": true,
@@ -964,7 +964,7 @@
  },
  "ft-mexico": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 14,
    "epg": true,
@@ -984,7 +984,7 @@
  },
  "ft-moldova": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 6,
    "epg": true,
@@ -1004,11 +1004,11 @@
  },
  "ft-monaco": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-mongolia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 41,
    "epg": true,
@@ -1028,7 +1028,7 @@
  },
  "ft-montenegro": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 4,
    "epg": true,
@@ -1048,11 +1048,11 @@
  },
  "ft-music_en": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-netherlands": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 13,
    "epg": true,
@@ -1072,19 +1072,19 @@
  },
  "ft-news": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-news_ar": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-news_es": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-nigeria": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 12,
    "epg": true,
@@ -1104,7 +1104,7 @@
  },
  "ft-north_korea": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 3,
    "epg": true,
@@ -1124,7 +1124,7 @@
  },
  "ft-north_macedonia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 31,
    "epg": true,
@@ -1144,7 +1144,7 @@
  },
  "ft-norway": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 6,
    "epg": true,
@@ -1164,11 +1164,11 @@
  },
  "ft-paraguay": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-peru": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 7,
    "epg": true,
@@ -1188,7 +1188,7 @@
  },
  "ft-poland": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 139,
    "epg": true,
@@ -1208,7 +1208,7 @@
  },
  "ft-portugal": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 15,
    "epg": true,
@@ -1228,7 +1228,7 @@
  },
  "ft-qatar": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 12,
    "epg": true,
@@ -1248,7 +1248,7 @@
  },
  "ft-romania": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 15,
    "epg": true,
@@ -1268,11 +1268,11 @@
  },
  "ft-san_marino": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-saudi_arabia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 14,
    "epg": true,
@@ -1292,7 +1292,7 @@
  },
  "ft-serbia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 9,
    "epg": true,
@@ -1312,7 +1312,7 @@
  },
  "ft-slovakia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 8,
    "epg": true,
@@ -1332,11 +1332,11 @@
  },
  "ft-slovenia": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-somalia": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 19,
    "epg": true,
@@ -1356,7 +1356,7 @@
  },
  "ft-spain": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 49,
    "epg": true,
@@ -1376,7 +1376,7 @@
  },
  "ft-sweden": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 14,
    "epg": true,
@@ -1396,7 +1396,7 @@
  },
  "ft-switzerland": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 6,
    "epg": true,
@@ -1416,7 +1416,7 @@
  },
  "ft-taiwan": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 13,
    "epg": true,
@@ -1436,7 +1436,7 @@
  },
  "ft-trinidad": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 6,
    "epg": true,
@@ -1456,7 +1456,7 @@
  },
  "ft-turkey": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 16,
    "epg": true,
@@ -1476,7 +1476,7 @@
  },
  "ft-turkmenistan": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 8,
    "epg": true,
@@ -1496,7 +1496,7 @@
  },
  "ft-uk": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 55,
    "epg": true,
@@ -1516,7 +1516,7 @@
  },
  "ft-ukraine": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 47,
    "epg": true,
@@ -1536,7 +1536,7 @@
  },
  "ft-united_arab_emirates": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 36,
    "epg": true,
@@ -1556,7 +1556,7 @@
  },
  "ft-usa": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 29,
    "epg": true,
@@ -1576,7 +1576,7 @@
  },
  "ft-venezuela": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 9,
    "epg": true,
@@ -1596,23 +1596,23 @@
  },
  "ft-vod_italy": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-vod_movies_en": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-weather": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-zz_documentaries_ar": {
   "fehlschlaege": 1,
-  "seit": "2026-12-22"
+  "seit": "2000-01-01"
  },
  "ft-zz_documentaries_en": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 3,
    "epg": true,
@@ -1631,7 +1631,7 @@
  },
  "ft-zz_movies": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 26,
    "epg": true,
@@ -1650,7 +1650,7 @@
  },
  "ft-zz_news_en": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 53,
    "epg": true,
@@ -1669,7 +1669,7 @@
  },
  "welt": {
   "fehlschlaege": 0,
-  "seit": "2026-12-22",
+  "seit": "2000-01-01",
   "zuletzt": {
    "count": 2202,
    "epg": true,

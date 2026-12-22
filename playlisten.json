@@ -579,8 +579,7 @@
   "epg": true,
   "lang": "",
   "land": "QA",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-kenya",
@@ -625,8 +624,7 @@
   "epg": true,
   "lang": "",
   "land": "KP",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-croatia",
@@ -656,8 +654,7 @@
   "epg": true,
   "lang": "ru",
   "land": "LV",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-lebanon",
@@ -672,8 +669,7 @@
   "epg": true,
   "lang": "",
   "land": "LB",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-lithuania",
@@ -688,8 +684,7 @@
   "epg": true,
   "lang": "",
   "land": "LT",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-luxembourg",
@@ -704,8 +699,7 @@
   "epg": true,
   "lang": "de",
   "land": "LU",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-macau",
@@ -720,8 +714,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-malta",
@@ -736,8 +729,7 @@
   "epg": true,
   "lang": "",
   "land": "MT",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-mexico",
@@ -752,8 +744,7 @@
   "epg": true,
   "lang": "",
   "land": "MX",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-moldova",
@@ -768,8 +759,7 @@
   "epg": true,
   "lang": "ru",
   "land": "MD",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-mongolia",
@@ -784,8 +774,7 @@
   "epg": true,
   "lang": "",
   "land": "MN",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-montenegro",
@@ -800,8 +789,7 @@
   "epg": true,
   "lang": "",
   "land": "ME",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-netherlands",
@@ -816,8 +804,7 @@
   "epg": true,
   "lang": "",
   "land": "NL",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-nigeria",
@@ -832,8 +819,7 @@
   "epg": true,
   "lang": "",
   "land": "NG",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-north_macedonia",
@@ -848,8 +834,7 @@
   "epg": true,
   "lang": "",
   "land": "MK",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-norway",
@@ -864,8 +849,7 @@
   "epg": true,
   "lang": "",
   "land": "NO",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-peru",
@@ -880,8 +864,7 @@
   "epg": true,
   "lang": "",
   "land": "PE",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-poland",
@@ -896,8 +879,7 @@
   "epg": true,
   "lang": "",
   "land": "PL",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-portugal",
@@ -912,8 +894,7 @@
   "epg": true,
   "lang": "",
   "land": "PT",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-romania",
@@ -928,8 +909,7 @@
   "epg": true,
   "lang": "",
   "land": "RO",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-saudi_arabia",
@@ -944,8 +924,7 @@
   "epg": true,
   "lang": "",
   "land": "SA",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-sweden",
@@ -960,8 +939,7 @@
   "epg": true,
   "lang": "",
   "land": "SE",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-switzerland",
@@ -976,8 +954,7 @@
   "epg": true,
   "lang": "de",
   "land": "CH",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-serbia",
@@ -992,8 +969,7 @@
   "epg": true,
   "lang": "",
   "land": "RS",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-slovakia",
@@ -1008,8 +984,7 @@
   "epg": true,
   "lang": "",
   "land": "SK",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-somalia",
@@ -1024,8 +999,7 @@
   "epg": true,
   "lang": "",
   "land": "SO",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-spain",
@@ -1040,8 +1014,7 @@
   "epg": true,
   "lang": "",
   "land": "ES",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-taiwan",
@@ -1056,8 +1029,7 @@
   "epg": true,
   "lang": "",
   "land": "TW",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-trinidad",
@@ -1072,8 +1044,7 @@
   "epg": true,
   "lang": "",
   "land": "TT",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-czech_republic",
@@ -1103,8 +1074,7 @@
   "epg": true,
   "lang": "",
   "land": "TM",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-turkey",
@@ -1119,8 +1089,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-ukraine",
@@ -1135,8 +1104,7 @@
   "epg": true,
   "lang": "",
   "land": "UA",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-hungary",
@@ -1166,8 +1134,7 @@
   "epg": true,
   "lang": "",
   "land": "VE",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-united_arab_emirates",
@@ -1182,8 +1149,7 @@
   "epg": true,
   "lang": "",
   "land": "AE",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-usa",
@@ -1198,8 +1164,7 @@
   "epg": true,
   "lang": "en",
   "land": "US",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-uk",
@@ -1214,8 +1179,7 @@
   "epg": true,
   "lang": "en",
   "land": "GB",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  },
  {
   "id": "ft-cyprus",
@@ -1275,7 +1239,6 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-22",
-  "neu": true
+  "geprueft": "2026-12-22"
  }
 ]
