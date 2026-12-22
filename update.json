@@ -1,0 +1,25 @@
+{
+ "version": "2.2.0",
+ "code": 5,
+ "notes": {
+  "de": "Kinovar erkennt Fehler jetzt selbst und bietet an, einen Bericht zu senden. Dazu kleinere Verbesserungen.",
+  "en": "Kinovar now detects errors itself and offers to send a report. Plus smaller improvements.",
+  "ru": "Kinovar теперь сам обнаруживает ошибки и предлагает отправить отчёт. А также мелкие улучшения."
+ },
+ "android": {
+  "size": 1886461,
+  "sha256": "d9acd1a19f1a664c90db05cd88609d680f64278ee4c1ab8f7fa354ebf9bb4b2b",
+  "urls": [
+   "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
+   "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.2.0/Kinovar-2.2.0.apk"
+  ]
+ },
+ "windows": {
+  "size": 139885236,
+  "sha256": "c99cb4e8ca9b5ad48c9de4788a67d4bd79ed3e1b96e35448f1819090d54825ac",
+  "urls": [
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.2.0/Kinovar-Setup-2.2.0.exe"
+  ]
+ }
+}
