@@ -1,18 +1,18 @@
 {
- "version": "2.8.0",
- "code": 14,
+ "version": "2.9.0",
+ "code": 15,
  "notes": {
-  "de": "„Mediathek“ ist jetzt der Platz für eigene Portale, ARD, ZDF und Co. stehen unter „Deutsche Mediathek“. Fertige Listen schaltest du in den Einstellungen unter Playlists ein und aus. Beim ersten Start fragt Kinovar, ob es sie gleich einschalten soll.",
-  "en": "“Media library” is now the place for your own portals; ARD, ZDF etc. are under “German media library”. Ready-made lists are switched on and off in Settings under Playlists. On first start Kinovar asks whether to switch them on.",
-  "ru": "«Медиатека» теперь место для своих порталов, ARD, ZDF и другие — в «Немецкой медиатеке». Готовые списки включаются и выключаются в настройках, в разделе «Плейлисты». При первом запуске Kinovar спрашивает, включить ли их сразу."
+  "de": "Neu: Webseiten für Fernseher lassen sich in der Mediathek eintragen und öffnen sich im eingebauten Browser mit Mauszeiger. Pfeiltasten bewegen, OK klickt, Menütaste öffnet das Menü, Zurück geht eine Seite zurück.",
+  "en": "New: web pages made for TVs can be added to the media library and open in the built-in browser with a pointer. Arrow keys move, OK clicks, the menu key opens the menu, Back goes back a page.",
+  "ru": "Новое: сайты для телевизоров можно добавить в медиатеку, они открываются во встроенном браузере с указателем. Стрелки двигают, OK нажимает, кнопка меню открывает меню, «Назад» — предыдущая страница."
  },
  "android": {
-  "size": 1902845,
-  "sha256": "7127045484693023b11c9dd2179191fddd9f9506352972733d4cf3a8e1092f36",
+  "size": 1906941,
+  "sha256": "aef95b28bb6d629a508b20fa216c9030c9fd2f3e50262c2d094b5873aa2985c6",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.8.0/Kinovar-2.8.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.9.0/Kinovar-2.9.0.apk"
   ]
  }
 }
