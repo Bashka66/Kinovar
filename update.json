@@ -1,18 +1,18 @@
 {
- "version": "2.16.1",
- "code": 25,
+ "version": "2.17.0",
+ "code": 26,
  "notes": {
-  "de": "Neu im Lampa-Modus: das Lampa-Protokoll (Menütaste → Lampa-Protokoll). Es zeigt, welche Anfragen Lampa und seine Erweiterungen über Kinovar stellen und was zurückkommt, und dazu Fehlermeldungen der Seite. So lässt sich sehen, woran eine Erweiterung scheitert.",
-  "en": "New in Lampa mode: the Lampa log (menu key → Lampa log). It shows which requests Lampa and its plugins make through Kinovar, what comes back, and error messages from the page, so you can see why a plugin fails.",
-  "ru": "Новое в режиме Lampa: журнал Lampa (кнопка меню → Журнал Lampa). Он показывает, какие запросы Lampa и её плагины делают через Kinovar, что приходит в ответ, а также ошибки страницы. Так видно, почему плагин не работает."
+  "de": "Schneller: Senderlisten mit vielen Tausend Sendern blättern bis zu zehnmal schneller, der Start ist kürzer, und auf Fire TV Sticks schaltet Kinovar teure Effekte automatisch ab (Einstellungen → Darstellung). Knöpfe: OK zeigt im Player jetzt immer Zurückspulen, Start/Pause, Stopp und Vorspulen, auch im Live-TV. Die Senderliste kommt mit OK lange halten oder über den Knopf „Senderliste“. Archiv: Kinovar erkennt das Archiv des Anbieters jetzt wie OTT Player, auch wenn es nur im Kopf der Liste steht oder nur die Tage angegeben sind. Die Listen werden dafür einmal neu eingelesen.",
+  "en": "Faster: channel lists with many thousands of channels scroll up to ten times faster, start-up is shorter, and on Fire TV sticks Kinovar turns off costly effects automatically (Settings → Display). Buttons: in the player OK now always shows rewind, play/pause, stop and fast forward, also in live TV. The channel list opens with a long OK press or the “Channel list” button. Archive: Kinovar now detects the provider archive like OTT Player, also when it is only stated in the playlist header or only the days are given. Lists are re-read once for this.",
+  "ru": "Быстрее: списки из многих тысяч каналов листаются до десяти раз быстрее, запуск короче, а на Fire TV Stick Kinovar сам отключает тяжёлые эффекты (Настройки → Отображение). Кнопки: OK в плеере теперь всегда показывает назад, пуск/пауза, стоп и вперёд, в том числе в эфире. Список каналов — долгим нажатием OK или кнопкой «Список каналов». Архив: Kinovar теперь распознаёт архив провайдера как OTT Player, даже если он указан только в заголовке списка или указаны только дни. Для этого списки один раз перечитываются."
  },
  "android": {
-  "size": 2157361,
-  "sha256": "318d06e53980500f08d145805bb838ce0c4d30342e1f27bb0ebf82df28a4b86d",
+  "size": 2214770,
+  "sha256": "775e4a2df9faca8cfff24f8011b0f89b760bbc4948b65d0ce8069248bc92a1a3",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.16.1/Kinovar-2.16.1.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.17.0/Kinovar-2.17.0.apk"
   ]
  }
 }
