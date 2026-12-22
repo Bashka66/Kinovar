@@ -1,18 +1,18 @@
 {
- "version": "2.9.1",
- "code": 16,
+ "version": "2.10.0",
+ "code": 17,
  "notes": {
-  "de": "Behoben: Seiten mit Bot-Schutz ließen sich nicht in der Mediathek eintragen (Fehler 403). Sie werden jetzt als Webseite gespeichert und im Browser geöffnet.",
-  "en": "Fixed: pages with bot protection could not be added to the media library (error 403). They are now saved as web pages and open in the browser.",
-  "ru": "Исправлено: сайты с защитой от ботов не добавлялись в медиатеку (ошибка 403). Теперь они сохраняются как сайты и открываются в браузере."
+  "de": "Neu: Video-Finder. Webseiten, die Videos offen einbinden oder Videodateien verlinken, zeigt die Mediathek als Liste mit Vorschaubildern, abgespielt im Kinovar-Player. Andere Seiten öffnen sich im Browser.",
+  "en": "New: video finder. Web pages that embed videos openly or link video files appear in the media library as a list with thumbnails and play in the Kinovar player. Other pages open in the browser.",
+  "ru": "Новое: поиск видео. Сайты, которые открыто встраивают видео или ссылаются на видеофайлы, показываются в медиатеке списком с превью и играют в плеере Kinovar. Остальные открываются в браузере."
  },
  "android": {
-  "size": 1906941,
-  "sha256": "3436c98ce58f3142271250c6702b94180c86ab461b00b1b751add08ec537326f",
+  "size": 1911037,
+  "sha256": "af6032de99005a449aaee828d7beb43668f3a6b10a177e9ab40e4f02ce85d712",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.9.1/Kinovar-2.9.1.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.10.0/Kinovar-2.10.0.apk"
   ]
  }
 }
