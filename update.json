@@ -1,18 +1,18 @@
 {
- "version": "2.12.0",
- "code": 19,
+ "version": "2.13.0",
+ "code": 20,
  "notes": {
-  "de": "Neu: Media Station X. In der Mediathek lässt sich ein MSX-Startparameter eintragen, Menüs und Inhalte erscheinen als Kacheln. Der Video-Finder im Browser erkennt laufende Videos jetzt genauer und wählt den besten Treffer.",
-  "en": "New: Media Station X. Enter an MSX start parameter in the media library; menus and content appear as tiles. The browser video finder now detects running videos more precisely and picks the best match.",
-  "ru": "Новое: Media Station X. В медиатеке можно указать стартовый параметр MSX, меню и содержимое отображаются плитками. Поиск видео в браузере точнее находит идущее видео и выбирает лучший вариант."
+  "de": "Live-TV zurückspulen: Links/Rechts spult direkt im Sender zurück und vor, auch auf Android-Boxen und Fernsehern ohne Spul-Tasten. Weiter zurück springt Kinovar in vergangene Sendungen (Replay oder eigenes Archiv) und von Sendung zu Sendung. OK öffnet die Senderliste. Browser: Pfeiltasten springen jetzt von Element zu Element, ohne Mauszeiger. Umschaltbar über das Menü (OK lang halten) unter „Steuerung wechseln“.",
+  "en": "Live TV rewind: Left/Right now rewinds and fast-forwards directly in the channel, also on Android boxes and TVs without seek keys. Going further back jumps into past programmes (replay or own archive) and from programme to programme. OK opens the channel list. Browser: arrow keys now jump from element to element without a mouse pointer. Switch via the menu (hold OK) under “Change control”.",
+  "ru": "Перемотка в эфире: влево/вправо перематывает канал назад и вперёд, в том числе на Android-приставках и телевизорах без кнопок перемотки. Дальше назад Kinovar переходит к прошедшим передачам (повтор или собственный архив) и от передачи к передаче. OK открывает список каналов. Браузер: стрелки теперь переходят от элемента к элементу без указателя мыши. Переключается в меню (долго держать OK) в пункте «Сменить управление»."
  },
  "android": {
-  "size": 1919299,
-  "sha256": "4c56898d42302a65fdd838be3294b6ac9a4936863983951efea0f6b4eec1aac6",
+  "size": 1927558,
+  "sha256": "9310b14253e29f362982a5b0e45404b520d9e0e610827cb20c199cdd42e684f5",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.12.0/Kinovar-2.12.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.13.0/Kinovar-2.13.0.apk"
   ]
  }
 }
