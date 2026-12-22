@@ -1,18 +1,18 @@
 {
- "version": "2.6.0",
- "code": 12,
+ "version": "2.7.0",
+ "code": 13,
  "notes": {
-  "de": "Updates kommen jetzt von selbst: Kinovar prüft gleich beim Start, lädt die neue Version im Hintergrund und fragt dann einmal „Jetzt installieren“. Danach öffnet sich die App wieder.",
-  "en": "Updates now arrive on their own: Kinovar checks right at start, downloads the new version in the background and then asks once “Install now”. The app reopens afterwards.",
-  "ru": "Обновления теперь приходят сами: Kinovar проверяет их сразу при запуске, скачивает новую версию в фоне и один раз спрашивает «Установить сейчас». После этого приложение откроется снова."
+  "de": "Kinovar startet jetzt mit dem zuletzt gesehenen Sender, in derselben Liste, zum Beispiel Favoriten. Die Senderliste ist in Seiten zu 10 Sendern geteilt: Mit ⏪ ⏩ oder Kanal +/− springst du eine Seite weiter.",
+  "en": "Kinovar now starts with the last channel you watched, in the same list, for example Favourites. The channel list is split into pages of 10: ⏪ ⏩ or channel +/− jumps one page.",
+  "ru": "Kinovar теперь запускается с последним просмотренным каналом, в том же списке, например в «Избранном». Список каналов разбит на страницы по 10: ⏪ ⏩ или канал +/− переключают страницу."
  },
  "android": {
   "size": 1898749,
-  "sha256": "662988e6b631ce0bb00af8be00c51f5c1670aad0b5396cb07760474b9719da10",
+  "sha256": "69ba5b57e8618d71be458aebeef18d31a8f10bb40139f68da02171c695d6ac7b",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.6.0/Kinovar-2.6.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.7.0/Kinovar-2.7.0.apk"
   ]
  }
 }
