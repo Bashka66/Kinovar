@@ -1,25 +1,18 @@
 {
- "version": "2.3.3",
- "code": 9,
+ "version": "2.4.0",
+ "code": 10,
  "notes": {
-  "de": "Kinovar startet jetzt auf Android und Fire TV. Die Verbindung zwischen Oberfläche und App fehlte, das ist behoben. Läuft auf aktuellen Android-Handys ohne Play-Protect-Sperre.",
-  "en": "Kinovar now starts on Android and Fire TV. The link between the interface and the app was missing; this is fixed. Installs on current Android phones without Play Protect blocking it.",
-  "ru": "Kinovar теперь запускается на Android и Fire TV. Не было связи между интерфейсом и приложением, это исправлено. Устанавливается на современные Android-смартфоны без блокировки Play Protect."
+  "de": "Neu: Portale. Eigene Portal-Adressen im JSON-, XML- oder M3U-Format eintragen, wie bei ForkPlayer, mit Ordnern, Suche und weiteren Seiten. Kinovar spielt direkte Videoadressen daraus ab.",
+  "en": "New: portals. Add your own portal addresses in JSON, XML or M3U format, as in ForkPlayer, with folders, search and further pages. Kinovar plays direct video addresses from them.",
+  "ru": "Новое: порталы. Добавляйте свои адреса порталов в формате JSON, XML или M3U, как в ForkPlayer, с папками, поиском и следующими страницами. Kinovar воспроизводит из них прямые адреса видео."
  },
  "android": {
-  "size": 1890557,
-  "sha256": "4b0f1f02ab5d8bc9769fdfeea3142ae2c2467c5cb42591beffed9e47f79a8196",
+  "size": 1898749,
+  "sha256": "aa1f4182356a0254cb36b33e73cc52f0a55bf1e7d5f799ed772b6b0306519116",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.3.3/Kinovar-2.3.3.apk"
-  ]
- },
- "windows": {
-  "size": 139909244,
-  "sha256": "d24ee6ba3c2fc4a7ed233549c8a681706192ab1b8787704f8bc473330c84e6b0",
-  "urls": [
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.3.3/Kinovar-Setup-2.3.3.exe"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.4.0/Kinovar-2.4.0.apk"
   ]
  }
 }
