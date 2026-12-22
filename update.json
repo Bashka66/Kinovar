@@ -1,18 +1,18 @@
 {
- "version": "2.4.0",
- "code": 10,
+ "version": "2.5.0",
+ "code": 11,
  "notes": {
-  "de": "Neu: Portale. Eigene Portal-Adressen im JSON-, XML- oder M3U-Format eintragen, wie bei ForkPlayer, mit Ordnern, Suche und weiteren Seiten. Kinovar spielt direkte Videoadressen daraus ab.",
-  "en": "New: portals. Add your own portal addresses in JSON, XML or M3U format, as in ForkPlayer, with folders, search and further pages. Kinovar plays direct video addresses from them.",
-  "ru": "Новое: порталы. Добавляйте свои адреса порталов в формате JSON, XML или M3U, как в ForkPlayer, с папками, поиском и следующими страницами. Kinovar воспроизводит из них прямые адреса видео."
+  "de": "Neu: „Filme & TV“ für eigene Portale (JSON, XML, M3U), mit Kacheln bei Postern. Einfacher Modus mit nur Live-TV und Filme & TV und großer Schrift. Auf Russisch ist jetzt alles übersetzt.",
+  "en": "New: “Movies & TV” for your own portals (JSON, XML, M3U), with tiles for posters. Simple mode with only live TV and Movies & TV and large text. Everything is now translated into Russian.",
+  "ru": "Новое: «Фильмы и ТВ» для своих порталов (JSON, XML, M3U), с плитками для постеров. Простой режим: только телеканалы и «Фильмы и ТВ», крупный шрифт. Всё переведено на русский."
  },
  "android": {
   "size": 1898749,
-  "sha256": "aa1f4182356a0254cb36b33e73cc52f0a55bf1e7d5f799ed772b6b0306519116",
+  "sha256": "d9093b70f20a067435b092fe0eff4f07e180acca9ad6a7682f25eef2b84d6b42",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.4.0/Kinovar-2.4.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.5.0/Kinovar-2.5.0.apk"
   ]
  }
 }
