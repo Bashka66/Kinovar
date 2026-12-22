@@ -1,18 +1,18 @@
 {
- "version": "2.13.0",
- "code": 20,
+ "version": "2.14.0",
+ "code": 21,
  "notes": {
-  "de": "Live-TV zurückspulen: Links/Rechts spult direkt im Sender zurück und vor, auch auf Android-Boxen und Fernsehern ohne Spul-Tasten. Weiter zurück springt Kinovar in vergangene Sendungen (Replay oder eigenes Archiv) und von Sendung zu Sendung. OK öffnet die Senderliste. Browser: Pfeiltasten springen jetzt von Element zu Element, ohne Mauszeiger. Umschaltbar über das Menü (OK lang halten) unter „Steuerung wechseln“.",
-  "en": "Live TV rewind: Left/Right now rewinds and fast-forwards directly in the channel, also on Android boxes and TVs without seek keys. Going further back jumps into past programmes (replay or own archive) and from programme to programme. OK opens the channel list. Browser: arrow keys now jump from element to element without a mouse pointer. Switch via the menu (hold OK) under “Change control”.",
-  "ru": "Перемотка в эфире: влево/вправо перематывает канал назад и вперёд, в том числе на Android-приставках и телевизорах без кнопок перемотки. Дальше назад Kinovar переходит к прошедшим передачам (повтор или собственный архив) и от передачи к передаче. OK открывает список каналов. Браузер: стрелки теперь переходят от элемента к элементу без указателя мыши. Переключается в меню (долго держать OK) в пункте «Сменить управление»."
+  "de": "Zeitpuffer: Ab dem Umschalten speichert Kinovar den Sender auf dem Gerät mit. Mit Links spulst du bis zu dem Moment zurück, in dem du eingeschaltet hast, auch bei Sendern ohne Replay. Standard 1 Stunde, einstellbar unter Einstellungen → Zeitpuffer zum Zurückspulen. Bei TS-Sendern holt Kinovar den Stream dafür nur einmal vom Anbieter. Mit eingeschaltetem Archiv lässt sich jetzt auch die laufende Sendung von Anfang an ansehen.",
+  "en": "Time-shift buffer: from the moment you switch to a channel, Kinovar records it on the device. Press Left to rewind back to when you switched, even on channels without replay. Default 1 hour, adjustable under Settings → Time-shift buffer for rewinding. For TS channels Kinovar fetches the stream only once from the provider. With the archive on, the current programme can now be watched from its start.",
+  "ru": "Буфер: с момента переключения Kinovar записывает канал на устройство. Кнопкой влево можно перемотать назад до момента переключения, даже на каналах без повтора. По умолчанию 1 час, настраивается в Настройки → Буфер для перемотки назад. Для TS-каналов Kinovar получает поток от провайдера только один раз. При включённом архиве текущую передачу теперь можно смотреть с начала."
  },
  "android": {
-  "size": 1927558,
-  "sha256": "9310b14253e29f362982a5b0e45404b520d9e0e610827cb20c199cdd42e684f5",
+  "size": 1935750,
+  "sha256": "26f2e0fa12dc3f707ba8dc2b59382a1216d41f045c8d62b4d7b8f960706b3566",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.13.0/Kinovar-2.13.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.14.0/Kinovar-2.14.0.apk"
   ]
  }
 }
