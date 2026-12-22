@@ -1,18 +1,18 @@
 {
- "version": "2.15.1",
- "code": 23,
+ "version": "2.16.0",
+ "code": 24,
  "notes": {
-  "de": "Behebt „Keine sichere Verbindung“ bei Seiten wie lampa.mx: Kinovar bringt jetzt eine aktuelle Liste der Stammzertifikate mit, für Geräte mit veralteter Liste. Kommt die App trotzdem nicht durch, öffnet die Seite im Browser. Fehlermeldungen nennen jetzt den Grund.",
-  "en": "Fixes “No secure connection” on sites such as lampa.mx: Kinovar now ships a current list of root certificates for devices with an outdated list. If the app still cannot connect, the page opens in the browser. Error messages now state the reason.",
-  "ru": "Исправлено «Нет защищённого соединения» на сайтах вроде lampa.mx: Kinovar теперь содержит актуальный список корневых сертификатов для устройств с устаревшим списком. Если соединения всё равно нет, страница открывается в браузере. Сообщения об ошибках теперь называют причину."
+  "de": "Neues Aussehen „Lack und Gold“ nach der Lackmalerei, von der Kinovar seinen Namen hat (Киноварь, Zinnoberrot). Mit Slogan und einer kurzen Balalaika-Melodie beim Start, abschaltbar unter Einstellungen → Sprache und Aussehen → Startmelodie. Im Player gibt es jetzt immer runde Knöpfe zum Zurückspulen, für Start/Pause, Stopp und Vorspulen. Die alten Farben bleiben unter „Farben“ wählbar.",
+  "en": "New look “Lacquer and gold”, after the lacquer painting Kinovar is named after (киноварь, cinnabar red). With a slogan and a short balalaika tune at start, can be turned off under Settings → Language and appearance → Start melody. The player now always shows round buttons for rewind, play/pause, stop and fast forward. The previous colours remain under “Colours”.",
+  "ru": "Новое оформление «Лак и золото» в духе лаковой миниатюры, в честь которой назван Kinovar (киноварь). Со слоганом и короткой мелодией балалайки при запуске, отключается в Настройки → Язык и внешний вид → Мелодия при запуске. В плеере теперь всегда есть круглые кнопки: назад, пуск/пауза, стоп и вперёд. Прежние цвета можно выбрать в разделе «Цвета»."
  },
  "android": {
-  "size": 2070980,
-  "sha256": "ae6d3bfcb362d9d661f38d857b4d49674459f99fd333990ef312cfe486d7f858",
+  "size": 2157361,
+  "sha256": "ebd3b7542ebd860f882fe9c33d241f0c4d8e6928aabaef1e4d0286bb36f688ca",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.15.1/Kinovar-2.15.1.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.16.0/Kinovar-2.16.0.apk"
   ]
  }
 }
