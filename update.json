@@ -1,18 +1,18 @@
 {
- "version": "2.15.0",
- "code": 22,
+ "version": "2.15.1",
+ "code": 23,
  "notes": {
-  "de": "Lampa läuft jetzt wie in der eigenen Lampa-App: Unter Mediathek die Adresse https://lampa.mx hinzufügen und öffnen. Kinovar erkennt Lampa, Erweiterungen funktionieren, Videos laufen im Kinovar-Player mit Weiterschauen und nächster Folge, danach geht es zurück zu Lampa. Menütaste: Kinovar-Menü.",
-  "en": "Lampa now runs like in its own Android app: add https://lampa.mx under Media library and open it. Kinovar detects Lampa, plugins work, videos play in the Kinovar player with resume and next episode, then you return to Lampa. Menu key: Kinovar menu.",
-  "ru": "Lampa теперь работает как в собственном приложении: добавьте https://lampa.mx в Медиатеке и откройте. Kinovar распознаёт Lampa, плагины работают, видео идут в плеере Kinovar с продолжением просмотра и следующей серией, затем возврат в Lampa. Кнопка меню: меню Kinovar."
+  "de": "Behebt „Keine sichere Verbindung“ bei Seiten wie lampa.mx: Kinovar bringt jetzt eine aktuelle Liste der Stammzertifikate mit, für Geräte mit veralteter Liste. Kommt die App trotzdem nicht durch, öffnet die Seite im Browser. Fehlermeldungen nennen jetzt den Grund.",
+  "en": "Fixes “No secure connection” on sites such as lampa.mx: Kinovar now ships a current list of root certificates for devices with an outdated list. If the app still cannot connect, the page opens in the browser. Error messages now state the reason.",
+  "ru": "Исправлено «Нет защищённого соединения» на сайтах вроде lampa.mx: Kinovar теперь содержит актуальный список корневых сертификатов для устройств с устаревшим списком. Если соединения всё равно нет, страница открывается в браузере. Сообщения об ошибках теперь называют причину."
  },
  "android": {
-  "size": 1939846,
-  "sha256": "312ca2a172f836fe7ff6f8b16ce9bbec0a4df5e933f0ccb5d6a82152b3f3de4c",
+  "size": 2070980,
+  "sha256": "ae6d3bfcb362d9d661f38d857b4d49674459f99fd333990ef312cfe486d7f858",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.15.0/Kinovar-2.15.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.15.1/Kinovar-2.15.1.apk"
   ]
  }
 }
