@@ -1,25 +1,25 @@
 {
- "version": "2.2.0",
- "code": 5,
+ "version": "2.3.0",
+ "code": 6,
  "notes": {
-  "de": "Kinovar erkennt Fehler jetzt selbst und bietet an, einen Bericht zu senden. Dazu kleinere Verbesserungen.",
-  "en": "Kinovar now detects errors itself and offers to send a report. Plus smaller improvements.",
-  "ru": "Kinovar теперь сам обнаруживает ошибки и предлагает отправить отчёт. А также мелкие улучшения."
+  "de": "Fertige Listen pflegen sich jetzt selbst: Ein Bot prüft sie täglich, tote Listen verschwinden, neue Länder kommen dazu. Listen in deiner Sprache stehen oben, mit Senderzahl und Hinweis auf TV-Programm.",
+  "en": "Ready-made lists now maintain themselves: a bot checks them daily, dead lists disappear and new countries are added. Lists in your language come first, with channel count and programme-guide note.",
+  "ru": "Готовые списки теперь обновляются сами: бот ежедневно проверяет их, нерабочие исчезают, добавляются новые страны. Списки на вашем языке стоят первыми, с числом каналов и пометкой о телепрограмме."
  },
  "android": {
   "size": 1886461,
-  "sha256": "d9acd1a19f1a664c90db05cd88609d680f64278ee4c1ab8f7fa354ebf9bb4b2b",
+  "sha256": "e61e26a960af0afbbd1b434b1f8412af01d6103f2727dbac8cda3286af60ab33",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.2.0/Kinovar-2.2.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.3.0/Kinovar-2.3.0.apk"
   ]
  },
  "windows": {
-  "size": 139885236,
-  "sha256": "c99cb4e8ca9b5ad48c9de4788a67d4bd79ed3e1b96e35448f1819090d54825ac",
+  "size": 139908228,
+  "sha256": "e37a09a48f31e22c7b9cb5d0a2cc74787303dbc0690874b9efcb41feb8124bbd",
   "urls": [
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.2.0/Kinovar-Setup-2.2.0.exe"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.3.0/Kinovar-Setup-2.3.0.exe"
   ]
  }
 }
