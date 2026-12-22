@@ -1,18 +1,18 @@
 {
- "version": "2.11.0",
- "code": 18,
+ "version": "2.12.0",
+ "code": 19,
  "notes": {
-  "de": "Neu im Browser: Startet auf einer Seite ein Video, erkennt Kinovar den Stream. Die Play-Taste spielt ihn im Kinovar-Player, das Menü zeigt alle gefundenen Videos.",
-  "en": "New in the browser: when a video starts on a page, Kinovar detects the stream. The Play key plays it in the Kinovar player; the menu lists all videos found.",
-  "ru": "Новое в браузере: когда на странице запускается видео, Kinovar находит поток. Кнопка Play — смотреть в плеере Kinovar, в меню — все найденные видео."
+  "de": "Neu: Media Station X. In der Mediathek lässt sich ein MSX-Startparameter eintragen, Menüs und Inhalte erscheinen als Kacheln. Der Video-Finder im Browser erkennt laufende Videos jetzt genauer und wählt den besten Treffer.",
+  "en": "New: Media Station X. Enter an MSX start parameter in the media library; menus and content appear as tiles. The browser video finder now detects running videos more precisely and picks the best match.",
+  "ru": "Новое: Media Station X. В медиатеке можно указать стартовый параметр MSX, меню и содержимое отображаются плитками. Поиск видео в браузере точнее находит идущее видео и выбирает лучший вариант."
  },
  "android": {
-  "size": 1911037,
-  "sha256": "0f07d0cfcee9501f75d4b375d6598ef14d1057cf7bc3584f1ca2ff909f1ae304",
+  "size": 1919299,
+  "sha256": "4c56898d42302a65fdd838be3294b6ac9a4936863983951efea0f6b4eec1aac6",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.11.0/Kinovar-2.11.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.12.0/Kinovar-2.12.0.apk"
   ]
  }
 }
