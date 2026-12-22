@@ -1,18 +1,18 @@
 {
- "version": "2.9.0",
- "code": 15,
+ "version": "2.9.1",
+ "code": 16,
  "notes": {
-  "de": "Neu: Webseiten für Fernseher lassen sich in der Mediathek eintragen und öffnen sich im eingebauten Browser mit Mauszeiger. Pfeiltasten bewegen, OK klickt, Menütaste öffnet das Menü, Zurück geht eine Seite zurück.",
-  "en": "New: web pages made for TVs can be added to the media library and open in the built-in browser with a pointer. Arrow keys move, OK clicks, the menu key opens the menu, Back goes back a page.",
-  "ru": "Новое: сайты для телевизоров можно добавить в медиатеку, они открываются во встроенном браузере с указателем. Стрелки двигают, OK нажимает, кнопка меню открывает меню, «Назад» — предыдущая страница."
+  "de": "Behoben: Seiten mit Bot-Schutz ließen sich nicht in der Mediathek eintragen (Fehler 403). Sie werden jetzt als Webseite gespeichert und im Browser geöffnet.",
+  "en": "Fixed: pages with bot protection could not be added to the media library (error 403). They are now saved as web pages and open in the browser.",
+  "ru": "Исправлено: сайты с защитой от ботов не добавлялись в медиатеку (ошибка 403). Теперь они сохраняются как сайты и открываются в браузере."
  },
  "android": {
   "size": 1906941,
-  "sha256": "aef95b28bb6d629a508b20fa216c9030c9fd2f3e50262c2d094b5873aa2985c6",
+  "sha256": "3436c98ce58f3142271250c6702b94180c86ab461b00b1b751add08ec537326f",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.9.0/Kinovar-2.9.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.9.1/Kinovar-2.9.1.apk"
   ]
  }
 }
