@@ -1,18 +1,18 @@
 {
- "version": "2.16.0",
- "code": 24,
+ "version": "2.16.1",
+ "code": 25,
  "notes": {
-  "de": "Neues Aussehen „Lack und Gold“ nach der Lackmalerei, von der Kinovar seinen Namen hat (Киноварь, Zinnoberrot). Mit Slogan und einer kurzen Balalaika-Melodie beim Start, abschaltbar unter Einstellungen → Sprache und Aussehen → Startmelodie. Im Player gibt es jetzt immer runde Knöpfe zum Zurückspulen, für Start/Pause, Stopp und Vorspulen. Die alten Farben bleiben unter „Farben“ wählbar.",
-  "en": "New look “Lacquer and gold”, after the lacquer painting Kinovar is named after (киноварь, cinnabar red). With a slogan and a short balalaika tune at start, can be turned off under Settings → Language and appearance → Start melody. The player now always shows round buttons for rewind, play/pause, stop and fast forward. The previous colours remain under “Colours”.",
-  "ru": "Новое оформление «Лак и золото» в духе лаковой миниатюры, в честь которой назван Kinovar (киноварь). Со слоганом и короткой мелодией балалайки при запуске, отключается в Настройки → Язык и внешний вид → Мелодия при запуске. В плеере теперь всегда есть круглые кнопки: назад, пуск/пауза, стоп и вперёд. Прежние цвета можно выбрать в разделе «Цвета»."
+  "de": "Neu im Lampa-Modus: das Lampa-Protokoll (Menütaste → Lampa-Protokoll). Es zeigt, welche Anfragen Lampa und seine Erweiterungen über Kinovar stellen und was zurückkommt, und dazu Fehlermeldungen der Seite. So lässt sich sehen, woran eine Erweiterung scheitert.",
+  "en": "New in Lampa mode: the Lampa log (menu key → Lampa log). It shows which requests Lampa and its plugins make through Kinovar, what comes back, and error messages from the page, so you can see why a plugin fails.",
+  "ru": "Новое в режиме Lampa: журнал Lampa (кнопка меню → Журнал Lampa). Он показывает, какие запросы Lampa и её плагины делают через Kinovar, что приходит в ответ, а также ошибки страницы. Так видно, почему плагин не работает."
  },
  "android": {
   "size": 2157361,
-  "sha256": "ebd3b7542ebd860f882fe9c33d241f0c4d8e6928aabaef1e4d0286bb36f688ca",
+  "sha256": "318d06e53980500f08d145805bb838ce0c4d30342e1f27bb0ebf82df28a4b86d",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.16.0/Kinovar-2.16.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.16.1/Kinovar-2.16.1.apk"
   ]
  }
 }
