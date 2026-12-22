@@ -1,25 +1,25 @@
 {
- "version": "2.3.0",
- "code": 6,
+ "version": "2.3.1",
+ "code": 7,
  "notes": {
-  "de": "Fertige Listen pflegen sich jetzt selbst: Ein Bot prüft sie täglich, tote Listen verschwinden, neue Länder kommen dazu. Listen in deiner Sprache stehen oben, mit Senderzahl und Hinweis auf TV-Programm.",
-  "en": "Ready-made lists now maintain themselves: a bot checks them daily, dead lists disappear and new countries are added. Lists in your language come first, with channel count and programme-guide note.",
-  "ru": "Готовые списки теперь обновляются сами: бот ежедневно проверяет их, нерабочие исчезают, добавляются новые страны. Списки на вашем языке стоят первыми, с числом каналов и пометкой о телепрограмме."
+  "de": "Kinovar lässt sich jetzt auf aktuellen Android-Handys installieren, ohne dass Play Protect blockiert. Angepasst an Android 11 bis 16: Aufnahmen im Hintergrund, Wecker, Benachrichtigungen und Bildschirmränder. Fertige Listen pflegt ein Bot täglich.",
+  "en": "Kinovar now installs on current Android phones without Play Protect blocking it. Adapted to Android 11 to 16: background recording, alarms, notifications and screen edges. Ready-made lists are maintained daily by a bot.",
+  "ru": "Kinovar теперь устанавливается на современные Android-смартфоны без блокировки Play Protect. Адаптировано к Android 11–16: запись в фоне, будильники, уведомления и края экрана. Готовые списки ежедневно обновляет бот."
  },
  "android": {
-  "size": 1886461,
-  "sha256": "e61e26a960af0afbbd1b434b1f8412af01d6103f2727dbac8cda3286af60ab33",
+  "size": 1890557,
+  "sha256": "8454df7ca0c2e14312be238b2e7fec006675514407499a57f5669954210ebd22",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.3.0/Kinovar-2.3.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.3.1/Kinovar-2.3.1.apk"
   ]
  },
  "windows": {
-  "size": 139908228,
-  "sha256": "e37a09a48f31e22c7b9cb5d0a2cc74787303dbc0690874b9efcb41feb8124bbd",
+  "size": 139888782,
+  "sha256": "6878df9986ed189459dc10f300c5217eb3a37eaa6fd338633d166eef70b315f2",
   "urls": [
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.3.0/Kinovar-Setup-2.3.0.exe"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.3.1/Kinovar-Setup-2.3.1.exe"
   ]
  }
 }
