@@ -1,18 +1,18 @@
 {
- "version": "2.7.0",
- "code": 13,
+ "version": "2.8.0",
+ "code": 14,
  "notes": {
-  "de": "Kinovar startet jetzt mit dem zuletzt gesehenen Sender, in derselben Liste, zum Beispiel Favoriten. Die Senderliste ist in Seiten zu 10 Sendern geteilt: Mit ⏪ ⏩ oder Kanal +/− springst du eine Seite weiter.",
-  "en": "Kinovar now starts with the last channel you watched, in the same list, for example Favourites. The channel list is split into pages of 10: ⏪ ⏩ or channel +/− jumps one page.",
-  "ru": "Kinovar теперь запускается с последним просмотренным каналом, в том же списке, например в «Избранном». Список каналов разбит на страницы по 10: ⏪ ⏩ или канал +/− переключают страницу."
+  "de": "„Mediathek“ ist jetzt der Platz für eigene Portale, ARD, ZDF und Co. stehen unter „Deutsche Mediathek“. Fertige Listen schaltest du in den Einstellungen unter Playlists ein und aus. Beim ersten Start fragt Kinovar, ob es sie gleich einschalten soll.",
+  "en": "“Media library” is now the place for your own portals; ARD, ZDF etc. are under “German media library”. Ready-made lists are switched on and off in Settings under Playlists. On first start Kinovar asks whether to switch them on.",
+  "ru": "«Медиатека» теперь место для своих порталов, ARD, ZDF и другие — в «Немецкой медиатеке». Готовые списки включаются и выключаются в настройках, в разделе «Плейлисты». При первом запуске Kinovar спрашивает, включить ли их сразу."
  },
  "android": {
-  "size": 1898749,
-  "sha256": "69ba5b57e8618d71be458aebeef18d31a8f10bb40139f68da02171c695d6ac7b",
+  "size": 1902845,
+  "sha256": "7127045484693023b11c9dd2179191fddd9f9506352972733d4cf3a8e1092f36",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.7.0/Kinovar-2.7.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.8.0/Kinovar-2.8.0.apk"
   ]
  }
 }
