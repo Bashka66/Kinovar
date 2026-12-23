@@ -14,5 +14,14 @@
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
    "https://github.com/Bashka66/Kinovar/releases/download/v2.18.3/Kinovar-2.18.3.apk"
   ]
+ },
+ "tizen": {
+  "version": "1.0.0",
+  "size": 1186781,
+  "sha256": "eecead7757c75d477bc03ca448cc60ba45abb6164c42e734c561c235e75509a9",
+  "urls": [
+   "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
+   "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
+  ]
  }
 }
