@@ -5,7 +5,7 @@
   "zuletzt": {
    "count": 315,
    "epg": false,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "de-alle",
    "info": {
     "de": "Auch regional, lokal und Shopping",
@@ -19,6 +19,7 @@
     "en": "Germany: all channels",
     "ru": "Германия: все каналы"
    },
+   "ok": 40,
    "url": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/kodi/kodi_tv.m3u"
   }
  },
@@ -28,7 +29,7 @@
   "zuletzt": {
    "count": 47,
    "epg": false,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "de-haupt",
    "info": {
     "de": "Das Erste, ZDF, arte und weitere. Guter Einstieg.",
@@ -42,6 +43,7 @@
     "en": "Germany: main channels",
     "ru": "Германия: основные каналы"
    },
+   "ok": 55,
    "url": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/clean/clean_tv_main.m3u"
   }
  },
@@ -51,7 +53,7 @@
   "zuletzt": {
    "count": 362,
    "epg": false,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "de-radio",
    "info": {},
    "land": "DE",
@@ -61,6 +63,7 @@
     "en": "Germany: radio",
     "ru": "Германия: радио"
    },
+   "ok": 95,
    "url": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/kodi/kodi_radio.m3u"
   }
  },
@@ -70,7 +73,7 @@
   "zuletzt": {
    "count": 17,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-albania",
    "info": {},
    "land": "AL",
@@ -80,11 +83,12 @@
     "en": "Albania",
     "ru": "Албания"
    },
+   "ok": 47,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_albania.m3u8"
   }
  },
  "ft-andorra": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-argentina": {
@@ -93,7 +97,7 @@
   "zuletzt": {
    "count": 26,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-argentina",
    "info": {},
    "land": "AR",
@@ -103,6 +107,7 @@
     "en": "Argentina",
     "ru": "Аргентина"
    },
+   "ok": 15,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_argentina.m3u8"
   }
  },
@@ -131,7 +136,7 @@
   "zuletzt": {
    "count": 26,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-australia",
    "info": {},
    "land": "AU",
@@ -141,6 +146,7 @@
     "en": "Australia",
     "ru": "Австралия"
    },
+   "ok": 82,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_australia.m3u8"
   }
  },
@@ -150,7 +156,7 @@
   "zuletzt": {
    "count": 9,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-austria",
    "info": {},
    "land": "AT",
@@ -160,6 +166,7 @@
     "en": "Austria",
     "ru": "Австрия"
    },
+   "ok": 80,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_austria.m3u8"
   }
  },
@@ -169,7 +176,7 @@
   "zuletzt": {
    "count": 11,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-azerbaijan",
    "info": {},
    "land": "AZ",
@@ -179,6 +186,7 @@
     "en": "Azerbaijan",
     "ru": "Азербайджан"
    },
+   "ok": 30,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_azerbaijan.m3u8"
   }
  },
@@ -188,7 +196,7 @@
   "zuletzt": {
    "count": 10,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-belgium",
    "info": {},
    "land": "BE",
@@ -198,6 +206,7 @@
     "en": "Belgium",
     "ru": "Бельгия"
    },
+   "ok": 11,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_belgium.m3u8"
   }
  },
@@ -207,7 +216,7 @@
   "zuletzt": {
    "count": 11,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-bosnia_and_herzegovina",
    "info": {},
    "land": "BA",
@@ -217,6 +226,7 @@
     "en": "Bosnia and Herzegovina",
     "ru": "Босния и Герцеговина"
    },
+   "ok": 67,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_bosnia_and_herzegovina.m3u8"
   }
  },
@@ -226,7 +236,7 @@
   "zuletzt": {
    "count": 11,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-brazil",
    "info": {},
    "land": "BR",
@@ -236,6 +246,7 @@
     "en": "Brazil",
     "ru": "Бразилия"
    },
+   "ok": 55,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8"
   }
  },
@@ -245,7 +256,7 @@
   "zuletzt": {
    "count": 7,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-bulgaria",
    "info": {},
    "land": "BG",
@@ -255,11 +266,12 @@
     "en": "Bulgaria",
     "ru": "Болгария"
    },
+   "ok": 86,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_bulgaria.m3u8"
   }
  },
  "ft-business": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-canada": {
@@ -268,7 +280,7 @@
   "zuletzt": {
    "count": 20,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-canada",
    "info": {},
    "land": "CA",
@@ -278,11 +290,12 @@
     "en": "Canada",
     "ru": "Канада"
    },
+   "ok": 41,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_canada.m3u8"
   }
  },
  "ft-chad": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-chile": {
@@ -291,7 +304,7 @@
   "zuletzt": {
    "count": 26,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-chile",
    "info": {},
    "land": "CL",
@@ -301,6 +314,7 @@
     "en": "Chile",
     "ru": "Чили"
    },
+   "ok": 65,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_chile.m3u8"
   }
  },
@@ -310,7 +324,7 @@
   "zuletzt": {
    "count": 21,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-china",
    "info": {},
    "land": "CN",
@@ -320,6 +334,7 @@
     "en": "China",
     "ru": "Китай"
    },
+   "ok": 95,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_china.m3u8"
   }
  },
@@ -329,7 +344,7 @@
   "zuletzt": {
    "count": 7,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-costa_rica",
    "info": {},
    "land": "CR",
@@ -339,6 +354,7 @@
     "en": "Costa Rica",
     "ru": "Коста-Рика"
    },
+   "ok": 43,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_costa_rica.m3u8"
   }
  },
@@ -348,7 +364,7 @@
   "zuletzt": {
    "count": 19,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-croatia",
    "info": {},
    "land": "HR",
@@ -358,6 +374,7 @@
     "en": "Croatia",
     "ru": "Хорватия"
    },
+   "ok": 56,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_croatia.m3u8"
   }
  },
@@ -367,7 +384,7 @@
   "zuletzt": {
    "count": 7,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-cyprus",
    "info": {},
    "land": "CY",
@@ -377,6 +394,7 @@
     "en": "Cyprus",
     "ru": "Кипр"
    },
+   "ok": 29,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_cyprus.m3u8"
   }
  },
@@ -386,7 +404,7 @@
   "zuletzt": {
    "count": 27,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-czech_republic",
    "info": {},
    "land": "CZ",
@@ -396,6 +414,7 @@
     "en": "Czech Republic",
     "ru": "Чехия"
    },
+   "ok": 60,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_czech_republic.m3u8"
   }
  },
@@ -405,7 +424,7 @@
   "zuletzt": {
    "count": 12,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-denmark",
    "info": {},
    "land": "DK",
@@ -415,19 +434,20 @@
     "en": "Denmark",
     "ru": "Дания"
    },
+   "ok": 100,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_denmark.m3u8"
   }
  },
  "ft-documentaries_ar": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-documentaries_en": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-dominican_republic": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-egypt": {
@@ -436,7 +456,7 @@
   "zuletzt": {
    "count": 12,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-egypt",
    "info": {},
    "land": "EG",
@@ -446,6 +466,7 @@
     "en": "Egypt",
     "ru": "Египет"
    },
+   "ok": 75,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_egypt.m3u8"
   }
  },
@@ -455,7 +476,7 @@
   "zuletzt": {
    "count": 8,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-estonia",
    "info": {},
    "land": "EE",
@@ -465,11 +486,12 @@
     "en": "Estonia",
     "ru": "Эстония"
    },
+   "ok": 100,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_estonia.m3u8"
   }
  },
  "ft-faroe_islands": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-finland": {
@@ -478,7 +500,7 @@
   "zuletzt": {
    "count": 29,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-finland",
    "info": {},
    "land": "FI",
@@ -488,6 +510,7 @@
     "en": "Finland",
     "ru": "Финляндия"
    },
+   "ok": 80,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_finland.m3u8"
   }
  },
@@ -497,7 +520,7 @@
   "zuletzt": {
    "count": 34,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-france",
    "info": {},
    "land": "FR",
@@ -507,6 +530,7 @@
     "en": "France",
     "ru": "Франция"
    },
+   "ok": 20,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_france.m3u8"
   }
  },
@@ -516,7 +540,7 @@
   "zuletzt": {
    "count": 11,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-georgia",
    "info": {},
    "land": "GE",
@@ -526,6 +550,7 @@
     "en": "Georgia",
     "ru": "Грузия"
    },
+   "ok": 40,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_georgia.m3u8"
   }
  },
@@ -535,7 +560,7 @@
   "zuletzt": {
    "count": 35,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-germany",
    "info": {},
    "land": "DE",
@@ -545,6 +570,7 @@
     "en": "Germany",
     "ru": "Германия"
    },
+   "ok": 62,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_germany.m3u8"
   }
  },
@@ -554,7 +580,7 @@
   "zuletzt": {
    "count": 61,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-greece",
    "info": {},
    "land": "GR",
@@ -564,11 +590,12 @@
     "en": "Greece",
     "ru": "Греция"
    },
+   "ok": 85,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_greece.m3u8"
   }
  },
  "ft-greenland": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-hong_kong": {
@@ -577,7 +604,7 @@
   "zuletzt": {
    "count": 5,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-hong_kong",
    "info": {},
    "land": "HK",
@@ -587,6 +614,7 @@
     "en": "Hong Kong",
     "ru": "Гонконг"
    },
+   "ok": 25,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_hong_kong.m3u8"
   }
  },
@@ -596,7 +624,7 @@
   "zuletzt": {
    "count": 86,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-hungary",
    "info": {},
    "land": "HU",
@@ -606,6 +634,7 @@
     "en": "Hungary",
     "ru": "Венгрия"
    },
+   "ok": 60,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_hungary.m3u8"
   }
  },
@@ -615,7 +644,7 @@
   "zuletzt": {
    "count": 3,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-iceland",
    "info": {},
    "land": "IS",
@@ -625,6 +654,7 @@
     "en": "Iceland",
     "ru": "Исландия"
    },
+   "ok": 67,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iceland.m3u8"
   }
  },
@@ -634,7 +664,7 @@
   "zuletzt": {
    "count": 41,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-india",
    "info": {},
    "land": "IN",
@@ -644,6 +674,7 @@
     "en": "India",
     "ru": "Индия"
    },
+   "ok": 25,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_india.m3u8"
   }
  },
@@ -672,7 +703,7 @@
   "zuletzt": {
    "count": 26,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-iran",
    "info": {},
    "land": "IR",
@@ -682,6 +713,7 @@
     "en": "Iran",
     "ru": "Иран"
    },
+   "ok": 95,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iran.m3u8"
   }
  },
@@ -691,7 +723,7 @@
   "zuletzt": {
    "count": 15,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-iraq",
    "info": {},
    "land": "IQ",
@@ -701,6 +733,7 @@
     "en": "Iraq",
     "ru": "Ирак"
    },
+   "ok": 53,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iraq.m3u8"
   }
  },
@@ -710,7 +743,7 @@
   "zuletzt": {
    "count": 18,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-ireland",
    "info": {},
    "land": "IE",
@@ -720,6 +753,7 @@
     "en": "Ireland",
     "ru": "Ирландия"
    },
+   "ok": 94,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_ireland.m3u8"
   }
  },
@@ -729,7 +763,7 @@
   "zuletzt": {
    "count": 8,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-israel",
    "info": {},
    "land": "IL",
@@ -739,6 +773,7 @@
     "en": "Israel",
     "ru": "Израиль"
    },
+   "ok": 50,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_israel.m3u8"
   }
  },
@@ -748,7 +783,7 @@
   "zuletzt": {
    "count": 440,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-italy",
    "info": {},
    "land": "IT",
@@ -758,6 +793,7 @@
     "en": "Italy",
     "ru": "Италия"
    },
+   "ok": 50,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_italy.m3u8"
   }
  },
@@ -767,7 +803,7 @@
   "zuletzt": {
    "count": 21,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-japan",
    "info": {},
    "land": "",
@@ -777,7 +813,7 @@
     "en": "日本 / Japan",
     "ru": "日本 / Japan"
    },
-   "neu": true,
+   "ok": 67,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_japan.m3u8"
   }
  },
@@ -787,7 +823,7 @@
   "zuletzt": {
    "count": 3,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-kazakhstan",
    "info": {},
    "land": "KZ",
@@ -797,6 +833,7 @@
     "en": "Kazakhstan",
     "ru": "Казахстан"
    },
+   "ok": 67,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_kazakhstan.m3u8"
   }
  },
@@ -806,7 +843,7 @@
   "zuletzt": {
    "count": 5,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-kenya",
    "info": {},
    "land": "KE",
@@ -816,6 +853,7 @@
     "en": "Kenya",
     "ru": "Кения"
    },
+   "ok": 20,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_kenya.m3u8"
   }
  },
@@ -825,7 +863,7 @@
   "zuletzt": {
    "count": 22,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-korea",
    "info": {},
    "land": "KP",
@@ -835,11 +873,12 @@
     "en": "Korea",
     "ru": "Корейская Народно-Демократическая Республика"
    },
+   "ok": 60,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_korea.m3u8"
   }
  },
  "ft-kosovo": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-latvia": {
@@ -848,7 +887,7 @@
   "zuletzt": {
    "count": 5,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-latvia",
    "info": {},
    "land": "LV",
@@ -858,7 +897,7 @@
     "en": "Latvia",
     "ru": "Латвия"
    },
-   "neu": true,
+   "ok": 25,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_latvia.m3u8"
   }
  },
@@ -868,7 +907,7 @@
   "zuletzt": {
    "count": 15,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-lebanon",
    "info": {},
    "land": "LB",
@@ -878,7 +917,7 @@
     "en": "Lebanon",
     "ru": "Ливан"
    },
-   "neu": true,
+   "ok": 73,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_lebanon.m3u8"
   }
  },
@@ -888,7 +927,7 @@
   "zuletzt": {
    "count": 10,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-lithuania",
    "info": {},
    "land": "LT",
@@ -898,7 +937,7 @@
     "en": "Lithuania",
     "ru": "Литва"
    },
-   "neu": true,
+   "ok": 30,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_lithuania.m3u8"
   }
  },
@@ -908,7 +947,7 @@
   "zuletzt": {
    "count": 3,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-luxembourg",
    "info": {},
    "land": "LU",
@@ -918,7 +957,7 @@
     "en": "Luxembourg",
     "ru": "Люксембург"
    },
-   "neu": true,
+   "ok": 67,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_luxembourg.m3u8"
   }
  },
@@ -948,7 +987,7 @@
   "zuletzt": {
    "count": 3,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-malta",
    "info": {},
    "land": "MT",
@@ -958,7 +997,7 @@
     "en": "Malta",
     "ru": "Мальта"
    },
-   "neu": true,
+   "ok": 67,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_malta.m3u8"
   }
  },
@@ -968,7 +1007,7 @@
   "zuletzt": {
    "count": 14,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-mexico",
    "info": {},
    "land": "MX",
@@ -978,7 +1017,7 @@
     "en": "Mexico",
     "ru": "Мексика"
    },
-   "neu": true,
+   "ok": 57,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_mexico.m3u8"
   }
  },
@@ -988,7 +1027,7 @@
   "zuletzt": {
    "count": 6,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-moldova",
    "info": {},
    "land": "MD",
@@ -998,12 +1037,12 @@
     "en": "Moldova",
     "ru": "Республика Молдова"
    },
-   "neu": true,
+   "ok": 80,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_moldova.m3u8"
   }
  },
  "ft-monaco": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-mongolia": {
@@ -1012,7 +1051,7 @@
   "zuletzt": {
    "count": 41,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-mongolia",
    "info": {},
    "land": "MN",
@@ -1022,7 +1061,7 @@
     "en": "Mongolia",
     "ru": "Монголия"
    },
-   "neu": true,
+   "ok": 95,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_mongolia.m3u8"
   }
  },
@@ -1032,7 +1071,7 @@
   "zuletzt": {
    "count": 4,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-montenegro",
    "info": {},
    "land": "ME",
@@ -1042,12 +1081,11 @@
     "en": "Montenegro",
     "ru": "Черногория"
    },
-   "neu": true,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_montenegro.m3u8"
   }
  },
  "ft-music_en": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-netherlands": {
@@ -1056,7 +1094,7 @@
   "zuletzt": {
    "count": 13,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-netherlands",
    "info": {},
    "land": "NL",
@@ -1066,20 +1104,20 @@
     "en": "Netherlands",
     "ru": "Нидерланды"
    },
-   "neu": true,
+   "ok": 100,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_netherlands.m3u8"
   }
  },
  "ft-news": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-news_ar": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-news_es": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-nigeria": {
@@ -1088,7 +1126,7 @@
   "zuletzt": {
    "count": 12,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-nigeria",
    "info": {},
    "land": "NG",
@@ -1098,7 +1136,7 @@
     "en": "Nigeria",
     "ru": "Нигерия"
    },
-   "neu": true,
+   "ok": 58,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_nigeria.m3u8"
   }
  },
@@ -1108,7 +1146,7 @@
   "zuletzt": {
    "count": 3,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-north_korea",
    "info": {},
    "land": "KP",
@@ -1118,7 +1156,7 @@
     "en": "North Korea",
     "ru": "Корейская Народно-Демократическая Республика"
    },
-   "neu": true,
+   "ok": 33,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_north_korea.m3u8"
   }
  },
@@ -1128,7 +1166,7 @@
   "zuletzt": {
    "count": 31,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-north_macedonia",
    "info": {},
    "land": "MK",
@@ -1138,7 +1176,7 @@
     "en": "North Macedonia",
     "ru": "Северная Македония"
    },
-   "neu": true,
+   "ok": 30,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_north_macedonia.m3u8"
   }
  },
@@ -1148,7 +1186,7 @@
   "zuletzt": {
    "count": 6,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-norway",
    "info": {},
    "land": "NO",
@@ -1158,12 +1196,11 @@
     "en": "Norway",
     "ru": "Норвегия"
    },
-   "neu": true,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_norway.m3u8"
   }
  },
  "ft-paraguay": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-peru": {
@@ -1172,7 +1209,7 @@
   "zuletzt": {
    "count": 7,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-peru",
    "info": {},
    "land": "PE",
@@ -1182,7 +1219,7 @@
     "en": "Peru",
     "ru": "Перу"
    },
-   "neu": true,
+   "ok": 71,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_peru.m3u8"
   }
  },
@@ -1192,7 +1229,7 @@
   "zuletzt": {
    "count": 139,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-poland",
    "info": {},
    "land": "PL",
@@ -1202,7 +1239,7 @@
     "en": "Poland",
     "ru": "Польша"
    },
-   "neu": true,
+   "ok": 55,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_poland.m3u8"
   }
  },
@@ -1212,7 +1249,7 @@
   "zuletzt": {
    "count": 15,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-portugal",
    "info": {},
    "land": "PT",
@@ -1222,7 +1259,7 @@
     "en": "Portugal",
     "ru": "Португалия"
    },
-   "neu": true,
+   "ok": 21,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_portugal.m3u8"
   }
  },
@@ -1232,7 +1269,7 @@
   "zuletzt": {
    "count": 12,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-qatar",
    "info": {},
    "land": "QA",
@@ -1242,7 +1279,7 @@
     "en": "Qatar",
     "ru": "Катар"
    },
-   "neu": true,
+   "ok": 67,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_qatar.m3u8"
   }
  },
@@ -1252,7 +1289,7 @@
   "zuletzt": {
    "count": 15,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-romania",
    "info": {},
    "land": "RO",
@@ -1262,12 +1299,12 @@
     "en": "Romania",
     "ru": "Румыния"
    },
-   "neu": true,
+   "ok": 75,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_romania.m3u8"
   }
  },
  "ft-san_marino": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-saudi_arabia": {
@@ -1276,7 +1313,7 @@
   "zuletzt": {
    "count": 14,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-saudi_arabia",
    "info": {},
    "land": "SA",
@@ -1286,7 +1323,7 @@
     "en": "Saudi Arabia",
     "ru": "Саудовская Аравия"
    },
-   "neu": true,
+   "ok": 43,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_saudi_arabia.m3u8"
   }
  },
@@ -1296,7 +1333,7 @@
   "zuletzt": {
    "count": 9,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-serbia",
    "info": {},
    "land": "RS",
@@ -1306,7 +1343,7 @@
     "en": "Serbia",
     "ru": "Сербия"
    },
-   "neu": true,
+   "ok": 86,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_serbia.m3u8"
   }
  },
@@ -1316,7 +1353,7 @@
   "zuletzt": {
    "count": 8,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-slovakia",
    "info": {},
    "land": "SK",
@@ -1326,12 +1363,12 @@
     "en": "Slovakia",
     "ru": "Словакия"
    },
-   "neu": true,
+   "ok": 75,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_slovakia.m3u8"
   }
  },
  "ft-slovenia": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-somalia": {
@@ -1340,7 +1377,7 @@
   "zuletzt": {
    "count": 19,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-somalia",
    "info": {},
    "land": "SO",
@@ -1350,7 +1387,7 @@
     "en": "Somalia",
     "ru": "Сомали"
    },
-   "neu": true,
+   "ok": 21,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_somalia.m3u8"
   }
  },
@@ -1360,7 +1397,7 @@
   "zuletzt": {
    "count": 49,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-spain",
    "info": {},
    "land": "ES",
@@ -1370,7 +1407,7 @@
     "en": "Spain",
     "ru": "Испания"
    },
-   "neu": true,
+   "ok": 50,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_spain.m3u8"
   }
  },
@@ -1380,7 +1417,7 @@
   "zuletzt": {
    "count": 14,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-sweden",
    "info": {},
    "land": "SE",
@@ -1390,7 +1427,7 @@
     "en": "Sweden",
     "ru": "Швеция"
    },
-   "neu": true,
+   "ok": 50,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_sweden.m3u8"
   }
  },
@@ -1400,7 +1437,7 @@
   "zuletzt": {
    "count": 6,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-switzerland",
    "info": {},
    "land": "CH",
@@ -1410,7 +1447,7 @@
     "en": "Switzerland",
     "ru": "Швейцария"
    },
-   "neu": true,
+   "ok": 33,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_switzerland.m3u8"
   }
  },
@@ -1460,7 +1497,7 @@
   "zuletzt": {
    "count": 16,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-turkey",
    "info": {},
    "land": "",
@@ -1470,7 +1507,7 @@
     "en": "Turkey",
     "ru": "Turkey"
    },
-   "neu": true,
+   "ok": 92,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8"
   }
  },
@@ -1480,7 +1517,7 @@
   "zuletzt": {
    "count": 8,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-turkmenistan",
    "info": {},
    "land": "TM",
@@ -1490,7 +1527,7 @@
     "en": "Turkmenistan",
     "ru": "Туркменистан"
    },
-   "neu": true,
+   "ok": 100,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkmenistan.m3u8"
   }
  },
@@ -1500,7 +1537,7 @@
   "zuletzt": {
    "count": 55,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-uk",
    "info": {},
    "land": "GB",
@@ -1510,7 +1547,7 @@
     "en": "UK",
     "ru": "Соединённое Королевство"
    },
-   "neu": true,
+   "ok": 80,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_uk.m3u8"
   }
  },
@@ -1520,7 +1557,7 @@
   "zuletzt": {
    "count": 47,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-ukraine",
    "info": {},
    "land": "UA",
@@ -1530,7 +1567,7 @@
     "en": "Ukraine",
     "ru": "Украина"
    },
-   "neu": true,
+   "ok": 60,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_ukraine.m3u8"
   }
  },
@@ -1540,7 +1577,7 @@
   "zuletzt": {
    "count": 36,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-united_arab_emirates",
    "info": {},
    "land": "AE",
@@ -1550,7 +1587,7 @@
     "en": "United Arab Emirates",
     "ru": "Объединённые Арабские Эмираты"
    },
-   "neu": true,
+   "ok": 30,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_united_arab_emirates.m3u8"
   }
  },
@@ -1560,7 +1597,7 @@
   "zuletzt": {
    "count": 29,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-usa",
    "info": {},
    "land": "US",
@@ -1570,7 +1607,7 @@
     "en": "USA",
     "ru": "Соединённые штаты"
    },
-   "neu": true,
+   "ok": 70,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_usa.m3u8"
   }
  },
@@ -1580,7 +1617,7 @@
   "zuletzt": {
    "count": 9,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-venezuela",
    "info": {},
    "land": "VE",
@@ -1590,24 +1627,24 @@
     "en": "Venezuela",
     "ru": "Боливарианская Республика Венесуэла"
    },
-   "neu": true,
+   "ok": 67,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_venezuela.m3u8"
   }
  },
  "ft-vod_italy": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-vod_movies_en": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-weather": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-zz_documentaries_ar": {
-  "fehlschlaege": 1,
+  "fehlschlaege": 2,
   "seit": "2000-01-01"
  },
  "ft-zz_documentaries_en": {
@@ -1616,7 +1653,7 @@
   "zuletzt": {
    "count": 3,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-zz_documentaries_en",
    "info": {},
    "land": "",
@@ -1635,7 +1672,7 @@
   "zuletzt": {
    "count": 26,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-zz_movies",
    "info": {},
    "land": "",
@@ -1645,6 +1682,7 @@
     "en": "Movie channels",
     "ru": "Киноканалы"
    },
+   "ok": 90,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_movies.m3u8"
   }
  },
@@ -1654,7 +1692,7 @@
   "zuletzt": {
    "count": 53,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "ft-zz_news_en",
    "info": {},
    "land": "",
@@ -1664,6 +1702,7 @@
     "en": "News in English",
     "ru": "Новости на английском"
    },
+   "ok": 35,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_news_en.m3u8"
   }
  },
@@ -1673,7 +1712,7 @@
   "zuletzt": {
    "count": 2202,
    "epg": true,
-   "geprueft": "2026-12-22",
+   "geprueft": "2026-12-23",
    "id": "welt",
    "info": {
     "de": "Mit TV-Programm",
@@ -1687,6 +1726,7 @@
     "en": "Worldwide: all countries",
     "ru": "Весь мир: все страны"
    },
+   "ok": 70,
    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
   }
  }

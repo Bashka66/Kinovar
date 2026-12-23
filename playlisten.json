@@ -16,7 +16,8 @@
   "epg": false,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 55
  },
  {
   "id": "de-alle",
@@ -35,7 +36,8 @@
   "epg": false,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 40
  },
  {
   "id": "de-radio",
@@ -50,7 +52,8 @@
   "epg": false,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 95
  },
  {
   "id": "welt",
@@ -69,7 +72,8 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 70
  },
  {
   "id": "ft-zz_documentaries_en",
@@ -84,7 +88,7 @@
   "epg": true,
   "lang": "en",
   "land": "",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23"
  },
  {
   "id": "ft-zz_movies",
@@ -99,7 +103,8 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 90
  },
  {
   "id": "ft-zz_news_en",
@@ -114,7 +119,8 @@
   "epg": true,
   "lang": "en",
   "land": "",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 35
  },
  {
   "id": "ft-albania",
@@ -129,7 +135,8 @@
   "epg": true,
   "lang": "",
   "land": "AL",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 47
  },
  {
   "id": "ft-argentina",
@@ -144,22 +151,8 @@
   "epg": true,
   "lang": "",
   "land": "AR",
-  "geprueft": "2026-12-22"
- },
- {
-  "id": "ft-armenia",
-  "name": {
-   "de": "Armenien",
-   "en": "Armenia",
-   "ru": "Армения"
-  },
-  "info": {},
-  "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_armenia.m3u8",
-  "count": 3,
-  "epg": true,
-  "lang": "ru",
-  "land": "AM",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 15
  },
  {
   "id": "ft-azerbaijan",
@@ -174,7 +167,8 @@
   "epg": true,
   "lang": "ru",
   "land": "AZ",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 30
  },
  {
   "id": "ft-australia",
@@ -189,7 +183,8 @@
   "epg": true,
   "lang": "en",
   "land": "AU",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 82
  },
  {
   "id": "ft-belgium",
@@ -204,7 +199,8 @@
   "epg": true,
   "lang": "",
   "land": "BE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 11
  },
  {
   "id": "ft-bosnia_and_herzegovina",
@@ -219,7 +215,8 @@
   "epg": true,
   "lang": "",
   "land": "BA",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 67
  },
  {
   "id": "ft-brazil",
@@ -234,7 +231,8 @@
   "epg": true,
   "lang": "",
   "land": "BR",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 55
  },
  {
   "id": "ft-bulgaria",
@@ -249,7 +247,8 @@
   "epg": true,
   "lang": "",
   "land": "BG",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 86
  },
  {
   "id": "ft-chile",
@@ -264,7 +263,8 @@
   "epg": true,
   "lang": "",
   "land": "CL",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 65
  },
  {
   "id": "ft-china",
@@ -279,7 +279,8 @@
   "epg": true,
   "lang": "",
   "land": "CN",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 95
  },
  {
   "id": "ft-costa_rica",
@@ -294,7 +295,8 @@
   "epg": true,
   "lang": "",
   "land": "CR",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 43
  },
  {
   "id": "ft-germany",
@@ -309,7 +311,8 @@
   "epg": true,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 62
  },
  {
   "id": "ft-denmark",
@@ -324,7 +327,8 @@
   "epg": true,
   "lang": "",
   "land": "DK",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 100
  },
  {
   "id": "ft-estonia",
@@ -339,7 +343,8 @@
   "epg": true,
   "lang": "ru",
   "land": "EE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 100
  },
  {
   "id": "ft-finland",
@@ -354,7 +359,8 @@
   "epg": true,
   "lang": "",
   "land": "FI",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 80
  },
  {
   "id": "ft-france",
@@ -369,7 +375,8 @@
   "epg": true,
   "lang": "",
   "land": "FR",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 20
  },
  {
   "id": "ft-georgia",
@@ -384,7 +391,8 @@
   "epg": true,
   "lang": "ru",
   "land": "GE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 40
  },
  {
   "id": "ft-greece",
@@ -399,7 +407,8 @@
   "epg": true,
   "lang": "",
   "land": "GR",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 85
  },
  {
   "id": "ft-hong_kong",
@@ -414,7 +423,8 @@
   "epg": true,
   "lang": "",
   "land": "HK",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 25
  },
  {
   "id": "ft-india",
@@ -429,22 +439,8 @@
   "epg": true,
   "lang": "",
   "land": "IN",
-  "geprueft": "2026-12-22"
- },
- {
-  "id": "ft-indonesia",
-  "name": {
-   "de": "Indonesien",
-   "en": "Indonesia",
-   "ru": "Индонезия"
-  },
-  "info": {},
-  "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_indonesia.m3u8",
-  "count": 3,
-  "epg": true,
-  "lang": "",
-  "land": "ID",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 25
  },
  {
   "id": "ft-iraq",
@@ -459,7 +455,8 @@
   "epg": true,
   "lang": "",
   "land": "IQ",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 53
  },
  {
   "id": "ft-iran",
@@ -474,7 +471,8 @@
   "epg": true,
   "lang": "",
   "land": "IR",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 95
  },
  {
   "id": "ft-ireland",
@@ -489,7 +487,8 @@
   "epg": true,
   "lang": "en",
   "land": "IE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 94
  },
  {
   "id": "ft-iceland",
@@ -504,7 +503,8 @@
   "epg": true,
   "lang": "",
   "land": "IS",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 67
  },
  {
   "id": "ft-israel",
@@ -519,7 +519,8 @@
   "epg": true,
   "lang": "",
   "land": "IL",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 50
  },
  {
   "id": "ft-italy",
@@ -534,7 +535,8 @@
   "epg": true,
   "lang": "",
   "land": "IT",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 50
  },
  {
   "id": "ft-canada",
@@ -549,7 +551,8 @@
   "epg": true,
   "lang": "en",
   "land": "CA",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 41
  },
  {
   "id": "ft-kazakhstan",
@@ -564,7 +567,8 @@
   "epg": true,
   "lang": "ru",
   "land": "KZ",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 67
  },
  {
   "id": "ft-qatar",
@@ -579,7 +583,8 @@
   "epg": true,
   "lang": "",
   "land": "QA",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 67
  },
  {
   "id": "ft-kenya",
@@ -594,7 +599,8 @@
   "epg": true,
   "lang": "",
   "land": "KE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 20
  },
  {
   "id": "ft-korea",
@@ -609,7 +615,8 @@
   "epg": true,
   "lang": "",
   "land": "KP",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 60
  },
  {
   "id": "ft-north_korea",
@@ -624,7 +631,8 @@
   "epg": true,
   "lang": "",
   "land": "KP",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 33
  },
  {
   "id": "ft-croatia",
@@ -639,7 +647,8 @@
   "epg": true,
   "lang": "",
   "land": "HR",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 56
  },
  {
   "id": "ft-latvia",
@@ -654,7 +663,8 @@
   "epg": true,
   "lang": "ru",
   "land": "LV",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 25
  },
  {
   "id": "ft-lebanon",
@@ -669,7 +679,8 @@
   "epg": true,
   "lang": "",
   "land": "LB",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 73
  },
  {
   "id": "ft-lithuania",
@@ -684,7 +695,8 @@
   "epg": true,
   "lang": "",
   "land": "LT",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 30
  },
  {
   "id": "ft-luxembourg",
@@ -699,22 +711,8 @@
   "epg": true,
   "lang": "de",
   "land": "LU",
-  "geprueft": "2026-12-22"
- },
- {
-  "id": "ft-macau",
-  "name": {
-   "de": "Macau",
-   "en": "Macau",
-   "ru": "Macau"
-  },
-  "info": {},
-  "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_macau.m3u8",
-  "count": 5,
-  "epg": true,
-  "lang": "",
-  "land": "",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 67
  },
  {
   "id": "ft-malta",
@@ -729,7 +727,8 @@
   "epg": true,
   "lang": "",
   "land": "MT",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 67
  },
  {
   "id": "ft-mexico",
@@ -744,7 +743,8 @@
   "epg": true,
   "lang": "",
   "land": "MX",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 57
  },
  {
   "id": "ft-moldova",
@@ -759,7 +759,8 @@
   "epg": true,
   "lang": "ru",
   "land": "MD",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 80
  },
  {
   "id": "ft-mongolia",
@@ -774,7 +775,8 @@
   "epg": true,
   "lang": "",
   "land": "MN",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 95
  },
  {
   "id": "ft-montenegro",
@@ -789,7 +791,7 @@
   "epg": true,
   "lang": "",
   "land": "ME",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23"
  },
  {
   "id": "ft-netherlands",
@@ -804,7 +806,8 @@
   "epg": true,
   "lang": "",
   "land": "NL",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 100
  },
  {
   "id": "ft-nigeria",
@@ -819,7 +822,8 @@
   "epg": true,
   "lang": "",
   "land": "NG",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 58
  },
  {
   "id": "ft-north_macedonia",
@@ -834,7 +838,8 @@
   "epg": true,
   "lang": "",
   "land": "MK",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 30
  },
  {
   "id": "ft-norway",
@@ -849,7 +854,7 @@
   "epg": true,
   "lang": "",
   "land": "NO",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23"
  },
  {
   "id": "ft-peru",
@@ -864,7 +869,8 @@
   "epg": true,
   "lang": "",
   "land": "PE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 71
  },
  {
   "id": "ft-poland",
@@ -879,7 +885,8 @@
   "epg": true,
   "lang": "",
   "land": "PL",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 55
  },
  {
   "id": "ft-portugal",
@@ -894,7 +901,8 @@
   "epg": true,
   "lang": "",
   "land": "PT",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 21
  },
  {
   "id": "ft-romania",
@@ -909,7 +917,8 @@
   "epg": true,
   "lang": "",
   "land": "RO",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 75
  },
  {
   "id": "ft-saudi_arabia",
@@ -924,7 +933,8 @@
   "epg": true,
   "lang": "",
   "land": "SA",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 43
  },
  {
   "id": "ft-sweden",
@@ -939,7 +949,8 @@
   "epg": true,
   "lang": "",
   "land": "SE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 50
  },
  {
   "id": "ft-switzerland",
@@ -954,7 +965,8 @@
   "epg": true,
   "lang": "de",
   "land": "CH",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 33
  },
  {
   "id": "ft-serbia",
@@ -969,7 +981,8 @@
   "epg": true,
   "lang": "",
   "land": "RS",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 86
  },
  {
   "id": "ft-slovakia",
@@ -984,7 +997,8 @@
   "epg": true,
   "lang": "",
   "land": "SK",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 75
  },
  {
   "id": "ft-somalia",
@@ -999,7 +1013,8 @@
   "epg": true,
   "lang": "",
   "land": "SO",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 21
  },
  {
   "id": "ft-spain",
@@ -1014,37 +1029,8 @@
   "epg": true,
   "lang": "",
   "land": "ES",
-  "geprueft": "2026-12-22"
- },
- {
-  "id": "ft-taiwan",
-  "name": {
-   "de": "Taiwan, Chinesische Provinz",
-   "en": "Taiwan",
-   "ru": "Китайская провинция Тайвань"
-  },
-  "info": {},
-  "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_taiwan.m3u8",
-  "count": 13,
-  "epg": true,
-  "lang": "",
-  "land": "TW",
-  "geprueft": "2026-12-22"
- },
- {
-  "id": "ft-trinidad",
-  "name": {
-   "de": "Trinidad und Tobago",
-   "en": "Trinidad",
-   "ru": "Тринидад и Тобаго"
-  },
-  "info": {},
-  "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_trinidad.m3u8",
-  "count": 6,
-  "epg": true,
-  "lang": "",
-  "land": "TT",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 50
  },
  {
   "id": "ft-czech_republic",
@@ -1059,7 +1045,8 @@
   "epg": true,
   "lang": "",
   "land": "CZ",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 60
  },
  {
   "id": "ft-turkmenistan",
@@ -1074,7 +1061,8 @@
   "epg": true,
   "lang": "",
   "land": "TM",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 100
  },
  {
   "id": "ft-turkey",
@@ -1089,7 +1077,8 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 92
  },
  {
   "id": "ft-ukraine",
@@ -1104,7 +1093,8 @@
   "epg": true,
   "lang": "",
   "land": "UA",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 60
  },
  {
   "id": "ft-hungary",
@@ -1119,7 +1109,8 @@
   "epg": true,
   "lang": "",
   "land": "HU",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 60
  },
  {
   "id": "ft-venezuela",
@@ -1134,7 +1125,8 @@
   "epg": true,
   "lang": "",
   "land": "VE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 67
  },
  {
   "id": "ft-united_arab_emirates",
@@ -1149,7 +1141,8 @@
   "epg": true,
   "lang": "",
   "land": "AE",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 30
  },
  {
   "id": "ft-usa",
@@ -1164,7 +1157,8 @@
   "epg": true,
   "lang": "en",
   "land": "US",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 70
  },
  {
   "id": "ft-uk",
@@ -1179,7 +1173,8 @@
   "epg": true,
   "lang": "en",
   "land": "GB",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 80
  },
  {
   "id": "ft-cyprus",
@@ -1194,7 +1189,8 @@
   "epg": true,
   "lang": "",
   "land": "CY",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 29
  },
  {
   "id": "ft-egypt",
@@ -1209,7 +1205,8 @@
   "epg": true,
   "lang": "",
   "land": "EG",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 75
  },
  {
   "id": "ft-austria",
@@ -1224,7 +1221,8 @@
   "epg": true,
   "lang": "de",
   "land": "AT",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 80
  },
  {
   "id": "ft-japan",
@@ -1239,6 +1237,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-22"
+  "geprueft": "2026-12-23",
+  "ok": 67
  }
 ]
