@@ -1,24 +1,24 @@
 {
- "version": "2.18.3",
- "code": 31,
+ "version": "2.19.0",
+ "code": 32,
  "notes": {
-  "de": "Spulen neu: Einmal Links oder Rechts drücken springt 5 Sekunden. Gedrückt halten: nach einer Sekunde im Sekundentakt je 10 Sekunden, ab 3 Sekunden Halten zweimal pro Sekunde je 30 Sekunden, ab 6 Sekunden schnell je 1 Minute, ab 10 Sekunden je 5 Minuten. Gilt für Filme, Serien, Archiv und Live-TV. Gesprungen wird beim Loslassen. Die Sprungweite für einen einzelnen Druck lässt sich in den Einstellungen ändern (Standard jetzt 5 Sekunden).",
-  "en": "New seeking: a single press of Left or Right jumps 5 seconds. Hold it: after one second it jumps 10 seconds every second, after 3 seconds 30 seconds twice a second, after 6 seconds quickly 1 minute at a time, after 10 seconds 5 minutes at a time. Works for films, series, archive and live TV. The jump happens when you let go. The jump for a single press can be changed in the settings (default now 5 seconds).",
-  "ru": "Новая перемотка: одно нажатие влево или вправо — 5 секунд. Если держать: через секунду каждую секунду по 10 секунд, через 3 секунды дважды в секунду по 30 секунд, через 6 секунд быстро по 1 минуте, через 10 секунд по 5 минут. Работает для фильмов, сериалов, архива и прямого эфира. Переход происходит, когда кнопку отпускают. Шаг одного нажатия можно изменить в настройках (теперь по умолчанию 5 секунд)."
+  "de": "Archiv wie bei OTT Player: Bei Sendern mit Archiv (z. B. Edem, 4 Tage) spult Links durchgehend zurück, über alle Sendungen hinweg, auch in Sendungen von gestern, die liefen, als Kinovar aus war. Gedrückt halten spult immer schneller. Unten stehen Uhrzeit und Abstand zu jetzt. Rechts spult wieder vor bis zum Livebild. Im Livebild zeigt Rechts das Archiv: die Sendungen der letzten Tage, OK spielt eine vergangene Sendung sofort ab. Dasselbe gibt es als Knopf „Archiv“. Das Archiv läuft nahtlos in die nächste Sendung weiter. Behoben: Bei Edem sprang das Archiv nach dem Laden wieder fast auf Live.",
+  "en": "Archive like OTT Player: on channels with an archive (e.g. Edem, 4 days) Left rewinds continuously across all shows, even into yesterday's shows that aired while Kinovar was off. Holding it rewinds faster and faster. The time and distance to now are shown at the bottom. Right moves forward again up to the live picture. In the live picture, Right shows the archive: the shows of the last days, OK plays a past show right away. The same is available as an 'Archive' button. The archive runs on seamlessly into the next show. Fixed: with Edem the archive jumped back almost to live after loading.",
+  "ru": "Архив как в OTT Player: на каналах с архивом (например, Edem, 4 дня) кнопка «влево» непрерывно перематывает назад через все передачи, даже во вчерашние, которые шли, когда Kinovar был выключен. Если держать — всё быстрее. Внизу видно время и сколько до прямого эфира. «Вправо» перематывает вперёд до прямого эфира. В прямом эфире «вправо» открывает архив: передачи последних дней, OK сразу включает прошедшую передачу. То же есть кнопкой «Архив». Архив без перерыва переходит в следующую передачу. Исправлено: у Edem архив после загрузки снова прыгал почти в прямой эфир."
  },
  "android": {
-  "size": 2218866,
-  "sha256": "12fa067b965da1dac33889b972cfc7f7b4e64d54d09107c645f16024f9c69641",
+  "size": 2222962,
+  "sha256": "083a9b1f8cc31da6f456cbc7f8241dd13eda8834ecbf720a351a8fae2fe71e4c",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.18.3/Kinovar-2.18.3.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.19.0/Kinovar-2.19.0.apk"
   ]
  },
  "tizen": {
-  "version": "1.0.0",
-  "size": 1186781,
-  "sha256": "eecead7757c75d477bc03ca448cc60ba45abb6164c42e734c561c235e75509a9",
+  "version": "1.0.1",
+  "size": 1187328,
+  "sha256": "b86dcbaaf12a86a83a4323099a2b05215f0dbca3b65976c308cfc9594f9d0606",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
