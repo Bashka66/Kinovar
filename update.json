@@ -1,18 +1,18 @@
 {
- "version": "2.17.1",
- "code": 27,
+ "version": "2.18.0",
+ "code": 28,
  "notes": {
-  "de": "Edem/iLook: Kinovar erkennt Edem-Listen jetzt und nutzt deren Archiv wie OTT Player (utc/lutc). Damit springt Links mehrere Stunden zurück, auch ohne den Sender vorher geschaut zu haben, und die Programmübersicht zeigt vergangene Sendungen. Bei Sendern mit Archiv des Anbieters lädt Kinovar den Sender nicht mehr doppelt, das behebt Ruckeln und Abbrüche. Die Listen werden dafür einmal neu eingelesen.",
-  "en": "Edem/iLook: Kinovar now detects Edem lists and uses their archive like OTT Player (utc/lutc). Left now jumps back several hours even without having watched the channel, and the guide shows past programmes. For channels with a provider archive Kinovar no longer loads the channel twice, which fixes stuttering and drop-outs. Lists are re-read once for this.",
-  "ru": "Edem/iLook: Kinovar теперь распознаёт списки Edem и использует их архив, как OTT Player (utc/lutc). Кнопка влево перематывает на несколько часов назад, даже если канал раньше не смотрели, а в программе видны прошедшие передачи. Для каналов с архивом провайдера Kinovar больше не загружает канал дважды — это убирает подтормаживания и обрывы. Для этого списки один раз перечитываются."
+  "de": "Netzkino: In der Mediathek „Seite hinzufügen“ → netzkino.de eintragen. Kinovar zeigt dann die kostenlosen Filme von Netzkino als Kacheln mit Bild, Jahr und Beschreibung, nach Kategorien sortiert, mit Suche. Ein Film öffnet sich auf der Netzkino-Seite und startet von selbst. Abgespielt wird in Netzkinos eigenem Player, mit Werbung und Kopierschutz, so wie auf der Webseite. Zurück schließt den Film. Netzkino ist nur in Deutschland, Österreich und der Schweiz verfügbar.",
+  "en": "Netzkino: in the media library choose “Add site” and enter netzkino.de. Kinovar then shows Netzkino's free films as tiles with picture, year and description, sorted by category, with search. A film opens on the Netzkino page and starts by itself. It plays in Netzkino's own player, with ads and copy protection, just like on the website. Back closes the film. Netzkino is only available in Germany, Austria and Switzerland.",
+  "ru": "Netzkino: в медиатеке выберите «Добавить сайт» и введите netzkino.de. Kinovar покажет бесплатные фильмы Netzkino плитками с картинкой, годом и описанием, по категориям, с поиском. Фильм открывается на странице Netzkino и запускается сам. Воспроизведение идёт в собственном плеере Netzkino, с рекламой и защитой от копирования, как на сайте. Кнопка «Назад» закрывает фильм. Netzkino доступен только в Германии, Австрии и Швейцарии."
  },
  "android": {
-  "size": 2214770,
-  "sha256": "6a5d0d87b78ee58ebfc165c5ad746842b4e711e02310bf9c3920f8912618d8bf",
+  "size": 2218866,
+  "sha256": "acaf3b5e31616d7176ebf9b270d15adb7890769a315f08d1cde594050c275fd9",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.17.1/Kinovar-2.17.1.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.18.0/Kinovar-2.18.0.apk"
   ]
  }
 }
