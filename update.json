@@ -1,18 +1,18 @@
 {
- "version": "2.18.0",
- "code": 28,
+ "version": "2.18.1",
+ "code": 29,
  "notes": {
-  "de": "Netzkino: In der Mediathek „Seite hinzufügen“ → netzkino.de eintragen. Kinovar zeigt dann die kostenlosen Filme von Netzkino als Kacheln mit Bild, Jahr und Beschreibung, nach Kategorien sortiert, mit Suche. Ein Film öffnet sich auf der Netzkino-Seite und startet von selbst. Abgespielt wird in Netzkinos eigenem Player, mit Werbung und Kopierschutz, so wie auf der Webseite. Zurück schließt den Film. Netzkino ist nur in Deutschland, Österreich und der Schweiz verfügbar.",
-  "en": "Netzkino: in the media library choose “Add site” and enter netzkino.de. Kinovar then shows Netzkino's free films as tiles with picture, year and description, sorted by category, with search. A film opens on the Netzkino page and starts by itself. It plays in Netzkino's own player, with ads and copy protection, just like on the website. Back closes the film. Netzkino is only available in Germany, Austria and Switzerland.",
-  "ru": "Netzkino: в медиатеке выберите «Добавить сайт» и введите netzkino.de. Kinovar покажет бесплатные фильмы Netzkino плитками с картинкой, годом и описанием, по категориям, с поиском. Фильм открывается на странице Netzkino и запускается сам. Воспроизведение идёт в собственном плеере Netzkino, с рекламой и защитой от копирования, как на сайте. Кнопка «Назад» закрывает фильм. Netzkino доступен только в Германии, Австрии и Швейцарии."
+  "de": "Webseiten mit eigenem Player wie netzkino.de öffnen sich in der Mediathek jetzt als richtige Webseite, sauber dargestellt und mit den Pfeiltasten bedienbar. Kinovar baut daraus keine Liste mehr und greift keine Videos ab: Kopierschutz und Werbung der Seite bleiben, wie sie sind. Das gilt für alle Seiten mit Kopierschutz oder Video-Werbung, Kinovar erkennt sie selbst. Auf einer Filmseite springt die erste Pfeiltaste gleich auf „Jetzt abspielen“, Zurück geht eine Seite zurück. Die Netzkino-Kacheln aus 2.18.0 sind dafür entfallen.",
+  "en": "Websites with their own player, such as netzkino.de, now open in the media library as a real website, displayed properly and usable with the arrow keys. Kinovar no longer turns them into a list and does not grab videos: the site's copy protection and ads stay as they are. This applies to every site with copy protection or video ads; Kinovar detects them by itself. On a film page the first arrow press jumps straight to the play button, Back goes back one page. The Netzkino tiles from 2.18.0 have been removed for this.",
+  "ru": "Сайты со своим плеером, например netzkino.de, теперь открываются в медиатеке как настоящий сайт: правильно отображаются и управляются стрелками. Kinovar больше не превращает их в список и не перехватывает видео: защита от копирования и реклама сайта остаются как есть. Это касается всех сайтов с защитой от копирования или видеорекламой, Kinovar распознаёт их сам. На странице фильма первое нажатие стрелки сразу переходит на кнопку воспроизведения, «Назад» возвращает на страницу назад. Плитки Netzkino из версии 2.18.0 убраны."
  },
  "android": {
   "size": 2218866,
-  "sha256": "acaf3b5e31616d7176ebf9b270d15adb7890769a315f08d1cde594050c275fd9",
+  "sha256": "36877121edb79eb984370af23f82212e458573c3501e6f7a555a7d339318ca1d",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.18.0/Kinovar-2.18.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.18.1/Kinovar-2.18.1.apk"
   ]
  }
 }
