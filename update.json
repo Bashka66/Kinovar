@@ -1,18 +1,18 @@
 {
- "version": "2.18.1",
- "code": 29,
+ "version": "2.18.2",
+ "code": 30,
  "notes": {
-  "de": "Webseiten mit eigenem Player wie netzkino.de öffnen sich in der Mediathek jetzt als richtige Webseite, sauber dargestellt und mit den Pfeiltasten bedienbar. Kinovar baut daraus keine Liste mehr und greift keine Videos ab: Kopierschutz und Werbung der Seite bleiben, wie sie sind. Das gilt für alle Seiten mit Kopierschutz oder Video-Werbung, Kinovar erkennt sie selbst. Auf einer Filmseite springt die erste Pfeiltaste gleich auf „Jetzt abspielen“, Zurück geht eine Seite zurück. Die Netzkino-Kacheln aus 2.18.0 sind dafür entfallen.",
-  "en": "Websites with their own player, such as netzkino.de, now open in the media library as a real website, displayed properly and usable with the arrow keys. Kinovar no longer turns them into a list and does not grab videos: the site's copy protection and ads stay as they are. This applies to every site with copy protection or video ads; Kinovar detects them by itself. On a film page the first arrow press jumps straight to the play button, Back goes back one page. The Netzkino tiles from 2.18.0 have been removed for this.",
-  "ru": "Сайты со своим плеером, например netzkino.de, теперь открываются в медиатеке как настоящий сайт: правильно отображаются и управляются стрелками. Kinovar больше не превращает их в список и не перехватывает видео: защита от копирования и реклама сайта остаются как есть. Это касается всех сайтов с защитой от копирования или видеорекламой, Kinovar распознаёт их сам. На странице фильма первое нажатие стрелки сразу переходит на кнопку воспроизведения, «Назад» возвращает на страницу назад. Плитки Netzkino из версии 2.18.0 убраны."
+  "de": "Webseiten mit eingebettetem Player (zum Beispiel russische Kinoseiten): Der Player ist jetzt mit den Pfeiltasten erreichbar, auf einer Filmseite landet die erste Pfeiltaste direkt auf ihm. OK legt den Player groß über den ganzen Bildschirm und startet ihn. Dann gilt: OK = Start/Pause, Pfeiltasten bedienen den Player, Zurück macht ihn wieder klein. Kleine Werberahmen werden nicht angesprungen.",
+  "en": "Websites with an embedded player (for example Russian film sites): the player can now be reached with the arrow keys; on a film page the first arrow press lands right on it. OK enlarges the player to the full screen and starts it. Then: OK = play/pause, the arrow keys control the player, Back shrinks it again. Small ad frames are skipped.",
+  "ru": "Сайты со встроенным плеером (например, русские киносайты): плеер теперь доступен стрелками, на странице фильма первое нажатие стрелки сразу попадает на него. OK разворачивает плеер на весь экран и запускает его. Дальше: OK — пуск/пауза, стрелки управляют плеером, «Назад» снова уменьшает его. Маленькие рекламные рамки пропускаются."
  },
  "android": {
   "size": 2218866,
-  "sha256": "36877121edb79eb984370af23f82212e458573c3501e6f7a555a7d339318ca1d",
+  "sha256": "e779e8ee461aefa063e171721aa2b10c65d41ffe10d7fc44706096199035af89",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.18.1/Kinovar-2.18.1.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.18.2/Kinovar-2.18.2.apk"
   ]
  }
 }
