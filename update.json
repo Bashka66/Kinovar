@@ -1,24 +1,24 @@
 {
- "version": "2.21.0",
- "code": 35,
+ "version": "2.22.0",
+ "code": 36,
  "notes": {
-  "de": "Fremde Player auf Webseiten lassen sich jetzt ganz mit der Fernbedienung bedienen, auch wenn sie in einem Rahmen einer anderen Seite stecken. Im großen Player holt Hoch oder Runter einen Rahmen auf die Menüs und Knöpfe des Players: Staffel, Folge, Tonspur, Abspielen, Weiter, Lautstärke, Einstellungen, Vollbild. Die Pfeile springen von Knopf zu Knopf und in aufgeklappte Listen, OK wählt aus. Zurück blendet den Rahmen aus, ein zweites Zurück macht den Player wieder klein. Ohne Rahmen gilt wie bisher: OK ist Start/Pause, links und rechts spulen. Vor- und Zurückspulen der Fernbedienung spulen jetzt auch im fremden Player.",
-  "en": "Third-party players on web pages can now be fully controlled with the remote, even when they sit in a frame from another site. In the enlarged player, Up or Down puts a frame on the player's menus and buttons: season, episode, audio track, play, next, volume, settings, fullscreen. The arrows jump from button to button and into opened lists, and OK selects. Back hides the frame, a second Back shrinks the player again. Without the frame it works as before: OK is play/pause, left and right seek. The remote's fast-forward and rewind keys now also seek in third-party players.",
-  "ru": "Чужими плеерами на сайтах теперь можно полностью управлять пультом, даже если они находятся в рамке другого сайта. В развёрнутом плеере кнопки «вверх» или «вниз» ставят рамку на меню и кнопки плеера: сезон, серия, озвучка, воспроизведение, следующая серия, громкость, настройки, полный экран. Стрелки переходят от кнопки к кнопке и в открытые списки, OK выбирает. «Назад» убирает рамку, второе «Назад» уменьшает плеер. Без рамки всё как раньше: OK — пуск/пауза, влево и вправо — перемотка. Кнопки перемотки на пульте теперь тоже перематывают в чужих плеерах."
+  "de": "Neuer Bereich Apps: Netflix, Prime Video, Disney+, YouTube, Kinopoisk, Okko, ivi und andere installierte Streaming-Apps liegen als Kacheln direkt in Kinovar, auch im einfachen Modus. OK öffnet die App, Zurück führt wieder zu Kinovar. Kinovar erkennt die üblichen Streaming-Apps von selbst. Über App hinzufügen kommt jede andere installierte App dazu, OK lange halten verschiebt oder entfernt eine Kachel. Diese Dienste spielen in ihrer eigenen App, weil sie kopiergeschützt sind.",
+  "en": "New Apps section: Netflix, Prime Video, Disney+, YouTube, Kinopoisk, Okko, ivi and other installed streaming apps appear as tiles right inside Kinovar, also in simple mode. OK opens the app, Back returns to Kinovar. Kinovar detects the usual streaming apps by itself. Add app adds any other installed app, and holding OK moves or removes a tile. These services play in their own app because they are copy-protected.",
+  "ru": "Новый раздел «Приложения»: Netflix, Prime Video, Disney+, YouTube, Кинопоиск, Okko, ivi и другие установленные стриминговые приложения отображаются плитками прямо в Kinovar, в том числе в простом режиме. OK открывает приложение, «Назад» возвращает в Kinovar. Обычные стриминговые приложения Kinovar находит сам. Через «Добавить приложение» можно добавить любое другое установленное приложение, удержание OK перемещает или удаляет плитку. Эти сервисы работают в собственных приложениях, потому что защищены от копирования."
  },
  "android": {
-  "size": 2235320,
-  "sha256": "143073cd4b80dd1a88da697bae18844819b203e9e8a9594d69c3411075d57436",
+  "size": 2239416,
+  "sha256": "dea9997394a786a00d11f3a69ba5fccb743ace4685feab58dfcaea8fef2e1fa6",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.21.0/Kinovar-2.21.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.22.0/Kinovar-2.22.0.apk"
   ]
  },
  "tizen": {
   "version": "1.0.3",
-  "size": 1187621,
-  "sha256": "d29ffcd2593003875ebb3e7d445b27112d6656bb240ded930adbab81af674c4c",
+  "size": 1189494,
+  "sha256": "1ab8a5b9622480942fbca2b58a4dba14399c036039c3cb98b58a5bec8a37ab0b",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
