@@ -1,24 +1,24 @@
 {
- "version": "2.23.0",
- "code": 37,
+ "version": "2.23.1",
+ "code": 38,
  "notes": {
-  "de": "Werbeblocker und Schutz im Browser der Mediathek. Werbung von bekannten Werbe-Servern wird nicht mehr geladen, auf allen Seiten. Die Seite selbst und ihr Player laufen normal weiter. Fremde Pop-ups öffnen sich nicht mehr; bisher haben sie die Seite ersetzt. Automatische Umleitungen auf fremde Seiten werden gestoppt, Seiten können nicht mehr mit Meldungsfenstern zuschütten und Zurück geht immer. Bei Netzkino und bezahlten Diensten mit Kopierschutz bleibt die Werbung, weil sie davon leben. Im Menü (OK lange halten) lässt sich Werbung pro Seite zulassen oder blocken, und eine blockierte Seite trotzdem öffnen.",
-  "en": "Ad blocker and protection in the media library browser. Ads from known ad servers are no longer loaded, on every site. The site itself and its player keep working normally. Third-party pop-ups no longer open; before, they replaced the page. Automatic redirects to other sites are stopped, sites can no longer flood you with message boxes, and Back always works. On Netzkino and paid copy-protected services the ads stay, because they live on them. In the menu (hold OK) ads can be allowed or blocked per site, and a blocked page can still be opened.",
-  "ru": "Блокировщик рекламы и защита в браузере медиатеки. Реклама с известных рекламных серверов больше не загружается, на всех сайтах. Сам сайт и его плеер работают как обычно. Чужие всплывающие окна больше не открываются — раньше они заменяли страницу. Автоматические переходы на чужие сайты останавливаются, сайты больше не могут засыпать окнами сообщений, а «Назад» работает всегда. На Netzkino и платных сервисах с защитой от копирования реклама остаётся, потому что они на ней живут. В меню (удерживать OK) рекламу можно разрешить или блокировать для каждого сайта, а заблокированную страницу всё же открыть."
+  "de": "Fehler behoben: Nach dem Wechsel auf die Steuerung „Tasten an die Seite geben“ ließ sich das Menü nicht mehr mit langem OK öffnen, und man kam nicht zurück. Jetzt öffnet OK lange halten das Menü in jeder Steuerung; kurz gedrückt geht OK wie bisher an die Seite. Zusätzlich öffnet Zurück lange halten überall das Menü, auch im Lampa-Modus.",
+  "en": "Fixed: after switching to the control mode where keys go to the page, holding OK no longer opened the menu, so there was no way back. Now holding OK opens the menu in every control mode; a short press still goes to the page. Holding Back also opens the menu everywhere, including Lampa mode.",
+  "ru": "Исправлено: после переключения на управление «Кнопки передаются странице» меню больше не открывалось долгим нажатием OK, и вернуться было нельзя. Теперь удержание OK открывает меню при любом управлении, короткое нажатие OK по-прежнему передаётся странице. Кроме того, удержание «Назад» везде открывает меню, в том числе в режиме Lampa."
  },
  "android": {
   "size": 2870339,
-  "sha256": "1fb88caad8271bf3a3e8a47b6feb7e3d419faa481982ce0671006e0dfe112c17",
+  "sha256": "29268df5d5e105b8faefb9aefc19aa006a485e7d5dc3637f4ec39db62bf8118b",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.23.0/Kinovar-2.23.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.23.1/Kinovar-2.23.1.apk"
   ]
  },
  "tizen": {
   "version": "1.0.3",
   "size": 1189494,
-  "sha256": "41bb0423ae622f8a4ddc4c3cdffcbcbe4165efd6e20c791403b158fffb840c41",
+  "sha256": "284f8a2985cfa8424af4ddc17534413e1097b473c4ec487d4e9563892df492af",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
