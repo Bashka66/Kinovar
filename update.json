@@ -1,24 +1,24 @@
 {
- "version": "2.20.0",
- "code": 34,
+ "version": "2.21.0",
+ "code": 35,
  "notes": {
-  "de": "Eigene Bildschirmtastatur auf Russisch und Deutsch. Sie erscheint jetzt auch bei Textfeldern auf Webseiten in der Mediathek, etwa bei der Suche, statt der Tastatur des Fire TV Sticks, die oft kein Russisch kann. Die Buchstaben liegen wie auf einer echten Tastatur: Russisch ЙЦУКЕН mit ё, Deutsch QWERTZ mit ä, ö, ü und ß. Eine Taste schaltet zwischen Русский und Deutsch um, Kinovar merkt sich die Wahl. Bedienung mit Pfeilen und OK, Zurück schließt, die Play-Taste öffnet bei Bedarf die Tastatur des Geräts. Außerdem zeigt die Schrift russische Buchstaben jetzt in der gewohnten russischen Form (к, п, т, д, л), vorher sahen einige aus wie lateinische Buchstaben.",
-  "en": "Own on-screen keyboard in Russian and German. It now also appears for text fields on web pages in the media library, such as search boxes, instead of the Fire TV Stick keyboard, which often has no Russian. The letters are laid out like a real keyboard: Russian ЙЦУКЕН with ё, German QWERTZ with ä, ö, ü and ß. One key switches between Русский and Deutsch, and Kinovar remembers the choice. Use the arrows and OK, Back closes it, and the Play key opens the device keyboard if needed. The font also shows Russian letters in their usual Russian shapes now (к, п, т, д, л); before, some looked like Latin letters.",
-  "ru": "Собственная экранная клавиатура на русском и немецком. Теперь она появляется и в текстовых полях на сайтах в медиатеке, например в поиске, вместо клавиатуры Fire TV Stick, где часто нет русского языка. Буквы расположены как на настоящей клавиатуре: русская ЙЦУКЕН с ё, немецкая QWERTZ с ä, ö, ü и ß. Одна кнопка переключает Русский и Deutsch, Kinovar запоминает выбор. Управление стрелками и OK, «Назад» закрывает, кнопка Play при необходимости открывает клавиатуру устройства. Кроме того, шрифт теперь показывает русские буквы в привычной форме (к, п, т, д, л) — раньше некоторые выглядели как латинские."
+  "de": "Fremde Player auf Webseiten lassen sich jetzt ganz mit der Fernbedienung bedienen, auch wenn sie in einem Rahmen einer anderen Seite stecken. Im großen Player holt Hoch oder Runter einen Rahmen auf die Menüs und Knöpfe des Players: Staffel, Folge, Tonspur, Abspielen, Weiter, Lautstärke, Einstellungen, Vollbild. Die Pfeile springen von Knopf zu Knopf und in aufgeklappte Listen, OK wählt aus. Zurück blendet den Rahmen aus, ein zweites Zurück macht den Player wieder klein. Ohne Rahmen gilt wie bisher: OK ist Start/Pause, links und rechts spulen. Vor- und Zurückspulen der Fernbedienung spulen jetzt auch im fremden Player.",
+  "en": "Third-party players on web pages can now be fully controlled with the remote, even when they sit in a frame from another site. In the enlarged player, Up or Down puts a frame on the player's menus and buttons: season, episode, audio track, play, next, volume, settings, fullscreen. The arrows jump from button to button and into opened lists, and OK selects. Back hides the frame, a second Back shrinks the player again. Without the frame it works as before: OK is play/pause, left and right seek. The remote's fast-forward and rewind keys now also seek in third-party players.",
+  "ru": "Чужими плеерами на сайтах теперь можно полностью управлять пультом, даже если они находятся в рамке другого сайта. В развёрнутом плеере кнопки «вверх» или «вниз» ставят рамку на меню и кнопки плеера: сезон, серия, озвучка, воспроизведение, следующая серия, громкость, настройки, полный экран. Стрелки переходят от кнопки к кнопке и в открытые списки, OK выбирает. «Назад» убирает рамку, второе «Назад» уменьшает плеер. Без рамки всё как раньше: OK — пуск/пауза, влево и вправо — перемотка. Кнопки перемотки на пульте теперь тоже перематывают в чужих плеерах."
  },
  "android": {
-  "size": 2231224,
-  "sha256": "47ed75797932e225a06f7eb11aa31e9df8ffcbb41fb82772b9aa1faed9b32197",
+  "size": 2235320,
+  "sha256": "143073cd4b80dd1a88da697bae18844819b203e9e8a9594d69c3411075d57436",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.20.0/Kinovar-2.20.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.21.0/Kinovar-2.21.0.apk"
   ]
  },
  "tizen": {
   "version": "1.0.3",
   "size": 1187621,
-  "sha256": "7c55a74efc12599435f3f5dfda7abac799a08546b672d4c72e228b9c9dab4cf7",
+  "sha256": "d29ffcd2593003875ebb3e7d445b27112d6656bb240ded930adbab81af674c4c",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
