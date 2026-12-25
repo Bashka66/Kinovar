@@ -1,24 +1,24 @@
 {
- "version": "2.19.1",
- "code": 33,
+ "version": "2.20.0",
+ "code": 34,
  "notes": {
-  "de": "Live-TV zurückspulen trifft jetzt die richtige Stelle, auch direkt nach dem Umschalten und 15–20 Minuten zurück (z. B. bei Edem). Kinovar erkennt bei jedem Sprung selbst, wie der Archiv-Server die Sendung liefert, und startet genau an der Uhrzeit, die angezeigt wurde. Vorher konnte der Sprung je nach Sender zu weit oder zu kurz landen. Halten spult jetzt gleichmäßiger: rund 12 Sekunden Halten sind etwa 15 Minuten zurück, man kann an der Anzeige gut loslassen.",
-  "en": "Rewinding live TV now lands on the right spot, even right after switching channels and 15–20 minutes back (e.g. with Edem). On every jump Kinovar detects how the archive server delivers the show and starts exactly at the time that was shown. Before, the jump could land too far or too short depending on the channel. Holding now rewinds more evenly: about 12 seconds of holding is roughly 15 minutes back, so it is easy to let go at the right time.",
-  "ru": "Перемотка прямого эфира теперь попадает в нужное место, даже сразу после переключения и на 15–20 минут назад (например, у Edem). При каждом переходе Kinovar сам определяет, как сервер архива отдаёт передачу, и начинает ровно с показанного времени. Раньше переход в зависимости от канала мог уйти слишком далеко или недостаточно. Удержание теперь перематывает равномернее: около 12 секунд удержания — примерно 15 минут назад, легко отпустить в нужный момент."
+  "de": "Eigene Bildschirmtastatur auf Russisch und Deutsch. Sie erscheint jetzt auch bei Textfeldern auf Webseiten in der Mediathek, etwa bei der Suche, statt der Tastatur des Fire TV Sticks, die oft kein Russisch kann. Die Buchstaben liegen wie auf einer echten Tastatur: Russisch ЙЦУКЕН mit ё, Deutsch QWERTZ mit ä, ö, ü und ß. Eine Taste schaltet zwischen Русский und Deutsch um, Kinovar merkt sich die Wahl. Bedienung mit Pfeilen und OK, Zurück schließt, die Play-Taste öffnet bei Bedarf die Tastatur des Geräts. Außerdem zeigt die Schrift russische Buchstaben jetzt in der gewohnten russischen Form (к, п, т, д, л), vorher sahen einige aus wie lateinische Buchstaben.",
+  "en": "Own on-screen keyboard in Russian and German. It now also appears for text fields on web pages in the media library, such as search boxes, instead of the Fire TV Stick keyboard, which often has no Russian. The letters are laid out like a real keyboard: Russian ЙЦУКЕН with ё, German QWERTZ with ä, ö, ü and ß. One key switches between Русский and Deutsch, and Kinovar remembers the choice. Use the arrows and OK, Back closes it, and the Play key opens the device keyboard if needed. The font also shows Russian letters in their usual Russian shapes now (к, п, т, д, л); before, some looked like Latin letters.",
+  "ru": "Собственная экранная клавиатура на русском и немецком. Теперь она появляется и в текстовых полях на сайтах в медиатеке, например в поиске, вместо клавиатуры Fire TV Stick, где часто нет русского языка. Буквы расположены как на настоящей клавиатуре: русская ЙЦУКЕН с ё, немецкая QWERTZ с ä, ö, ü и ß. Одна кнопка переключает Русский и Deutsch, Kinovar запоминает выбор. Управление стрелками и OK, «Назад» закрывает, кнопка Play при необходимости открывает клавиатуру устройства. Кроме того, шрифт теперь показывает русские буквы в привычной форме (к, п, т, д, л) — раньше некоторые выглядели как латинские."
  },
  "android": {
-  "size": 2222962,
-  "sha256": "c6d5db123ac69fa56c6d880157a598b577c9387566d83806eaae15293da7898a",
+  "size": 2231224,
+  "sha256": "47ed75797932e225a06f7eb11aa31e9df8ffcbb41fb82772b9aa1faed9b32197",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.19.1/Kinovar-2.19.1.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.20.0/Kinovar-2.20.0.apk"
   ]
  },
  "tizen": {
-  "version": "1.0.2",
-  "size": 1187453,
-  "sha256": "69950a68907878c9b8d2aebdaa99a194fa9d8bf5d7033e554635a304c774e4ca",
+  "version": "1.0.3",
+  "size": 1187621,
+  "sha256": "7c55a74efc12599435f3f5dfda7abac799a08546b672d4c72e228b9c9dab4cf7",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
