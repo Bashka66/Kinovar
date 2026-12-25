@@ -1,24 +1,24 @@
 {
- "version": "2.22.0",
- "code": 36,
+ "version": "2.23.0",
+ "code": 37,
  "notes": {
-  "de": "Neuer Bereich Apps: Netflix, Prime Video, Disney+, YouTube, Kinopoisk, Okko, ivi und andere installierte Streaming-Apps liegen als Kacheln direkt in Kinovar, auch im einfachen Modus. OK öffnet die App, Zurück führt wieder zu Kinovar. Kinovar erkennt die üblichen Streaming-Apps von selbst. Über App hinzufügen kommt jede andere installierte App dazu, OK lange halten verschiebt oder entfernt eine Kachel. Diese Dienste spielen in ihrer eigenen App, weil sie kopiergeschützt sind.",
-  "en": "New Apps section: Netflix, Prime Video, Disney+, YouTube, Kinopoisk, Okko, ivi and other installed streaming apps appear as tiles right inside Kinovar, also in simple mode. OK opens the app, Back returns to Kinovar. Kinovar detects the usual streaming apps by itself. Add app adds any other installed app, and holding OK moves or removes a tile. These services play in their own app because they are copy-protected.",
-  "ru": "Новый раздел «Приложения»: Netflix, Prime Video, Disney+, YouTube, Кинопоиск, Okko, ivi и другие установленные стриминговые приложения отображаются плитками прямо в Kinovar, в том числе в простом режиме. OK открывает приложение, «Назад» возвращает в Kinovar. Обычные стриминговые приложения Kinovar находит сам. Через «Добавить приложение» можно добавить любое другое установленное приложение, удержание OK перемещает или удаляет плитку. Эти сервисы работают в собственных приложениях, потому что защищены от копирования."
+  "de": "Werbeblocker und Schutz im Browser der Mediathek. Werbung von bekannten Werbe-Servern wird nicht mehr geladen, auf allen Seiten. Die Seite selbst und ihr Player laufen normal weiter. Fremde Pop-ups öffnen sich nicht mehr; bisher haben sie die Seite ersetzt. Automatische Umleitungen auf fremde Seiten werden gestoppt, Seiten können nicht mehr mit Meldungsfenstern zuschütten und Zurück geht immer. Bei Netzkino und bezahlten Diensten mit Kopierschutz bleibt die Werbung, weil sie davon leben. Im Menü (OK lange halten) lässt sich Werbung pro Seite zulassen oder blocken, und eine blockierte Seite trotzdem öffnen.",
+  "en": "Ad blocker and protection in the media library browser. Ads from known ad servers are no longer loaded, on every site. The site itself and its player keep working normally. Third-party pop-ups no longer open; before, they replaced the page. Automatic redirects to other sites are stopped, sites can no longer flood you with message boxes, and Back always works. On Netzkino and paid copy-protected services the ads stay, because they live on them. In the menu (hold OK) ads can be allowed or blocked per site, and a blocked page can still be opened.",
+  "ru": "Блокировщик рекламы и защита в браузере медиатеки. Реклама с известных рекламных серверов больше не загружается, на всех сайтах. Сам сайт и его плеер работают как обычно. Чужие всплывающие окна больше не открываются — раньше они заменяли страницу. Автоматические переходы на чужие сайты останавливаются, сайты больше не могут засыпать окнами сообщений, а «Назад» работает всегда. На Netzkino и платных сервисах с защитой от копирования реклама остаётся, потому что они на ней живут. В меню (удерживать OK) рекламу можно разрешить или блокировать для каждого сайта, а заблокированную страницу всё же открыть."
  },
  "android": {
-  "size": 2239416,
-  "sha256": "dea9997394a786a00d11f3a69ba5fccb743ace4685feab58dfcaea8fef2e1fa6",
+  "size": 2870339,
+  "sha256": "1fb88caad8271bf3a3e8a47b6feb7e3d419faa481982ce0671006e0dfe112c17",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.22.0/Kinovar-2.22.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.23.0/Kinovar-2.23.0.apk"
   ]
  },
  "tizen": {
   "version": "1.0.3",
   "size": 1189494,
-  "sha256": "1ab8a5b9622480942fbca2b58a4dba14399c036039c3cb98b58a5bec8a37ab0b",
+  "sha256": "41bb0423ae622f8a4ddc4c3cdffcbcbe4165efd6e20c791403b158fffb840c41",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
