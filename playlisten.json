@@ -16,7 +16,7 @@
   "epg": false,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 55
  },
  {
@@ -36,7 +36,7 @@
   "epg": false,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 40
  },
  {
@@ -52,7 +52,7 @@
   "epg": false,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 95
  },
  {
@@ -72,7 +72,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 70
  },
  {
@@ -88,7 +88,7 @@
   "epg": true,
   "lang": "en",
   "land": "",
-  "geprueft": "2026-12-24"
+  "geprueft": "2026-12-25"
  },
  {
   "id": "ft-zz_movies",
@@ -103,7 +103,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 90
  },
  {
@@ -119,7 +119,7 @@
   "epg": true,
   "lang": "en",
   "land": "",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 35
  },
  {
@@ -135,7 +135,7 @@
   "epg": true,
   "lang": "",
   "land": "AL",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 53
  },
  {
@@ -151,7 +151,7 @@
   "epg": true,
   "lang": "",
   "land": "AR",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 15
  },
  {
@@ -167,7 +167,7 @@
   "epg": true,
   "lang": "ru",
   "land": "AZ",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 30
  },
  {
@@ -183,7 +183,7 @@
   "epg": true,
   "lang": "en",
   "land": "AU",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 82
  },
  {
@@ -199,7 +199,7 @@
   "epg": true,
   "lang": "",
   "land": "BE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 11
  },
  {
@@ -215,8 +215,8 @@
   "epg": true,
   "lang": "",
   "land": "BA",
-  "geprueft": "2026-12-24",
-  "ok": 56
+  "geprueft": "2026-12-25",
+  "ok": 78
  },
  {
   "id": "ft-brazil",
@@ -231,7 +231,7 @@
   "epg": true,
   "lang": "",
   "land": "BR",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 55
  },
  {
@@ -247,8 +247,8 @@
   "epg": true,
   "lang": "",
   "land": "BG",
-  "geprueft": "2026-12-24",
-  "ok": 86
+  "geprueft": "2026-12-25",
+  "ok": 29
  },
  {
   "id": "ft-chile",
@@ -263,7 +263,7 @@
   "epg": true,
   "lang": "",
   "land": "CL",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 65
  },
  {
@@ -279,7 +279,7 @@
   "epg": true,
   "lang": "",
   "land": "CN",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 95
  },
  {
@@ -295,7 +295,7 @@
   "epg": true,
   "lang": "",
   "land": "CR",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 43
  },
  {
@@ -311,7 +311,7 @@
   "epg": true,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 62
  },
  {
@@ -327,7 +327,7 @@
   "epg": true,
   "lang": "",
   "land": "DK",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 100
  },
  {
@@ -343,7 +343,7 @@
   "epg": true,
   "lang": "ru",
   "land": "EE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 100
  },
  {
@@ -359,8 +359,8 @@
   "epg": true,
   "lang": "",
   "land": "FI",
-  "geprueft": "2026-12-24",
-  "ok": 85
+  "geprueft": "2026-12-25",
+  "ok": 80
  },
  {
   "id": "ft-france",
@@ -375,7 +375,7 @@
   "epg": true,
   "lang": "",
   "land": "FR",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 25
  },
  {
@@ -391,7 +391,7 @@
   "epg": true,
   "lang": "ru",
   "land": "GE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 40
  },
  {
@@ -407,8 +407,8 @@
   "epg": true,
   "lang": "",
   "land": "GR",
-  "geprueft": "2026-12-24",
-  "ok": 85
+  "geprueft": "2026-12-25",
+  "ok": 80
  },
  {
   "id": "ft-hong_kong",
@@ -423,7 +423,7 @@
   "epg": true,
   "lang": "",
   "land": "HK",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 25
  },
  {
@@ -439,7 +439,7 @@
   "epg": true,
   "lang": "",
   "land": "IN",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 25
  },
  {
@@ -455,7 +455,7 @@
   "epg": true,
   "lang": "",
   "land": "IQ",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 53
  },
  {
@@ -471,7 +471,7 @@
   "epg": true,
   "lang": "",
   "land": "IR",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 95
  },
  {
@@ -487,7 +487,7 @@
   "epg": true,
   "lang": "en",
   "land": "IE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 94
  },
  {
@@ -503,7 +503,7 @@
   "epg": true,
   "lang": "",
   "land": "IS",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 67
  },
  {
@@ -519,7 +519,7 @@
   "epg": true,
   "lang": "",
   "land": "IL",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 50
  },
  {
@@ -535,7 +535,7 @@
   "epg": true,
   "lang": "",
   "land": "IT",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 60
  },
  {
@@ -551,8 +551,8 @@
   "epg": true,
   "lang": "en",
   "land": "CA",
-  "geprueft": "2026-12-24",
-  "ok": 41
+  "geprueft": "2026-12-25",
+  "ok": 35
  },
  {
   "id": "ft-kazakhstan",
@@ -567,7 +567,7 @@
   "epg": true,
   "lang": "ru",
   "land": "KZ",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 67
  },
  {
@@ -583,8 +583,8 @@
   "epg": true,
   "lang": "",
   "land": "QA",
-  "geprueft": "2026-12-24",
-  "ok": 58
+  "geprueft": "2026-12-25",
+  "ok": 67
  },
  {
   "id": "ft-kenya",
@@ -599,7 +599,7 @@
   "epg": true,
   "lang": "",
   "land": "KE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 20
  },
  {
@@ -615,7 +615,7 @@
   "epg": true,
   "lang": "",
   "land": "KP",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 60
  },
  {
@@ -631,7 +631,7 @@
   "epg": true,
   "lang": "",
   "land": "KP",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 33
  },
  {
@@ -647,7 +647,7 @@
   "epg": true,
   "lang": "",
   "land": "HR",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 50
  },
  {
@@ -663,7 +663,7 @@
   "epg": true,
   "lang": "ru",
   "land": "LV",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 25
  },
  {
@@ -679,8 +679,8 @@
   "epg": true,
   "lang": "",
   "land": "LB",
-  "geprueft": "2026-12-24",
-  "ok": 73
+  "geprueft": "2026-12-25",
+  "ok": 80
  },
  {
   "id": "ft-lithuania",
@@ -695,7 +695,7 @@
   "epg": true,
   "lang": "",
   "land": "LT",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 30
  },
  {
@@ -711,7 +711,7 @@
   "epg": true,
   "lang": "de",
   "land": "LU",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 67
  },
  {
@@ -727,7 +727,7 @@
   "epg": true,
   "lang": "",
   "land": "MT",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 67
  },
  {
@@ -743,8 +743,8 @@
   "epg": true,
   "lang": "",
   "land": "MX",
-  "geprueft": "2026-12-24",
-  "ok": 57
+  "geprueft": "2026-12-25",
+  "ok": 71
  },
  {
   "id": "ft-moldova",
@@ -759,7 +759,7 @@
   "epg": true,
   "lang": "ru",
   "land": "MD",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 80
  },
  {
@@ -775,7 +775,7 @@
   "epg": true,
   "lang": "",
   "land": "MN",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 95
  },
  {
@@ -791,7 +791,7 @@
   "epg": true,
   "lang": "",
   "land": "ME",
-  "geprueft": "2026-12-24"
+  "geprueft": "2026-12-25"
  },
  {
   "id": "ft-netherlands",
@@ -806,7 +806,7 @@
   "epg": true,
   "lang": "",
   "land": "NL",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 100
  },
  {
@@ -822,7 +822,7 @@
   "epg": true,
   "lang": "",
   "land": "NG",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 58
  },
  {
@@ -838,8 +838,8 @@
   "epg": true,
   "lang": "",
   "land": "MK",
-  "geprueft": "2026-12-24",
-  "ok": 30
+  "geprueft": "2026-12-25",
+  "ok": 35
  },
  {
   "id": "ft-norway",
@@ -854,7 +854,7 @@
   "epg": true,
   "lang": "",
   "land": "NO",
-  "geprueft": "2026-12-24"
+  "geprueft": "2026-12-25"
  },
  {
   "id": "ft-peru",
@@ -869,8 +869,8 @@
   "epg": true,
   "lang": "",
   "land": "PE",
-  "geprueft": "2026-12-24",
-  "ok": 57
+  "geprueft": "2026-12-25",
+  "ok": 43
  },
  {
   "id": "ft-poland",
@@ -885,7 +885,7 @@
   "epg": true,
   "lang": "",
   "land": "PL",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 55
  },
  {
@@ -901,7 +901,7 @@
   "epg": true,
   "lang": "",
   "land": "PT",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 21
  },
  {
@@ -917,7 +917,7 @@
   "epg": true,
   "lang": "",
   "land": "RO",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 75
  },
  {
@@ -933,8 +933,8 @@
   "epg": true,
   "lang": "",
   "land": "SA",
-  "geprueft": "2026-12-24",
-  "ok": 43
+  "geprueft": "2026-12-25",
+  "ok": 86
  },
  {
   "id": "ft-sweden",
@@ -949,7 +949,7 @@
   "epg": true,
   "lang": "",
   "land": "SE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 50
  },
  {
@@ -965,7 +965,7 @@
   "epg": true,
   "lang": "de",
   "land": "CH",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 33
  },
  {
@@ -981,7 +981,7 @@
   "epg": true,
   "lang": "",
   "land": "RS",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 86
  },
  {
@@ -997,8 +997,8 @@
   "epg": true,
   "lang": "",
   "land": "SK",
-  "geprueft": "2026-12-24",
-  "ok": 50
+  "geprueft": "2026-12-25",
+  "ok": 62
  },
  {
   "id": "ft-somalia",
@@ -1013,7 +1013,7 @@
   "epg": true,
   "lang": "",
   "land": "SO",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 21
  },
  {
@@ -1029,7 +1029,7 @@
   "epg": true,
   "lang": "",
   "land": "ES",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 50
  },
  {
@@ -1045,7 +1045,7 @@
   "epg": true,
   "lang": "",
   "land": "CZ",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 55
  },
  {
@@ -1061,7 +1061,7 @@
   "epg": true,
   "lang": "",
   "land": "TM",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 100
  },
  {
@@ -1077,7 +1077,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 85
  },
  {
@@ -1093,7 +1093,7 @@
   "epg": true,
   "lang": "",
   "land": "UA",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 60
  },
  {
@@ -1109,7 +1109,7 @@
   "epg": true,
   "lang": "",
   "land": "HU",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 60
  },
  {
@@ -1125,8 +1125,8 @@
   "epg": true,
   "lang": "",
   "land": "VE",
-  "geprueft": "2026-12-24",
-  "ok": 67
+  "geprueft": "2026-12-25",
+  "ok": 56
  },
  {
   "id": "ft-united_arab_emirates",
@@ -1141,7 +1141,7 @@
   "epg": true,
   "lang": "",
   "land": "AE",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 35
  },
  {
@@ -1157,7 +1157,7 @@
   "epg": true,
   "lang": "en",
   "land": "US",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 75
  },
  {
@@ -1173,8 +1173,8 @@
   "epg": true,
   "lang": "en",
   "land": "GB",
-  "geprueft": "2026-12-24",
-  "ok": 80
+  "geprueft": "2026-12-25",
+  "ok": 75
  },
  {
   "id": "ft-cyprus",
@@ -1189,7 +1189,7 @@
   "epg": true,
   "lang": "",
   "land": "CY",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 29
  },
  {
@@ -1205,8 +1205,8 @@
   "epg": true,
   "lang": "",
   "land": "EG",
-  "geprueft": "2026-12-24",
-  "ok": 75
+  "geprueft": "2026-12-25",
+  "ok": 83
  },
  {
   "id": "ft-austria",
@@ -1221,7 +1221,7 @@
   "epg": true,
   "lang": "de",
   "land": "AT",
-  "geprueft": "2026-12-24",
+  "geprueft": "2026-12-25",
   "ok": 80
  },
  {
@@ -1237,7 +1237,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2026-12-24",
-  "ok": 67
+  "geprueft": "2026-12-25",
+  "ok": 56
  }
 ]
