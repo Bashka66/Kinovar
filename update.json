@@ -1,24 +1,24 @@
 {
- "version": "2.24.0",
- "code": 39,
+ "version": "2.24.1",
+ "code": 40,
  "notes": {
-  "de": "Die Zeitleiste im Player ist jetzt wählbar. OK zeigt die Knöpfe, Hoch springt auf die Zeitleiste. Dort spulen Links und Rechts zurück und vor: einmal drücken 5 Sekunden, halten immer schneller, das Menü bleibt dabei offen. OK springt sofort an die gewählte Stelle, ohne Spulen schaltet OK Start und Pause. Runter oder Zurück geht wieder zu den Knöpfen. Das gilt für Replay und Archiv, Filme und Serien und für Live-TV mit Archiv oder Zeitpuffer.",
-  "en": "The timeline in the player can now be selected. OK shows the buttons, Up moves to the timeline. There, Left and Right rewind and fast-forward: one press is 5 seconds, holding goes faster and faster, and the menu stays open. OK jumps straight to the chosen spot; without seeking, OK toggles play and pause. Down or Back returns to the buttons. This works for replay and archive, movies and series, and live TV with archive or time-shift buffer.",
-  "ru": "Шкалу времени в плеере теперь можно выбрать. OK показывает кнопки, «вверх» переходит на шкалу. На ней «влево» и «вправо» перематывают назад и вперёд: одно нажатие — 5 секунд, удержание — всё быстрее, меню при этом остаётся открытым. OK сразу переходит в выбранное место, без перемотки OK включает и ставит на паузу. «Вниз» или «Назад» возвращает к кнопкам. Работает для повтора и архива, фильмов и сериалов, а также для прямого эфира с архивом или буфером."
+  "de": "Spulen im Replay und im Live-TV: Der Balken läuft jetzt sofort mit und zeigt schon beim Drücken und Halten die angepeilte Stelle und Uhrzeit, nicht erst nach dem Sprung. Nach dem Loslassen springt Kinovar von selbst dorthin, ohne Bestätigen. Außerdem lässt sich auch während eines Replays umschalten: Hoch und Runter wechseln den Sender, OK lange halten zeigt die Senderliste.",
+  "en": "Seeking in replay and live TV: the bar now moves right away and shows the target spot and time while you press and hold, not only after the jump. When you let go, Kinovar jumps there by itself, no confirmation needed. You can also switch channels during a replay: Up and Down change the channel, holding OK shows the channel list.",
+  "ru": "Перемотка в повторе и прямом эфире: шкала теперь сразу движется и уже при нажатии и удержании показывает нужное место и время, а не только после перехода. Когда кнопку отпускают, Kinovar сам переходит туда, подтверждать не нужно. Кроме того, во время повтора можно переключать каналы: «вверх» и «вниз» меняют канал, удержание OK показывает список каналов."
  },
  "android": {
   "size": 2870339,
-  "sha256": "ae2eccf5d14f0aed87f479610cc89e189090533e9c2a64cbf2721e4c5798284c",
+  "sha256": "dcfd3b4518187b5c01aed37fee950d5a1397bc24a12465b5a4d21ed42630b45e",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.24.0/Kinovar-2.24.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.24.1/Kinovar-2.24.1.apk"
   ]
  },
  "tizen": {
-  "version": "1.0.4",
-  "size": 1189900,
-  "sha256": "a7948e3e891c4a97ade86a95b14755ef5efba59465c277e50617288fa3229457",
+  "version": "1.0.5",
+  "size": 1190131,
+  "sha256": "6e9603c9107b394300e8555fe18e9013ce5c058a139485a7103415ffb6f79c79",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
