@@ -1,24 +1,24 @@
 {
- "version": "2.23.1",
- "code": 38,
+ "version": "2.24.0",
+ "code": 39,
  "notes": {
-  "de": "Fehler behoben: Nach dem Wechsel auf die Steuerung „Tasten an die Seite geben“ ließ sich das Menü nicht mehr mit langem OK öffnen, und man kam nicht zurück. Jetzt öffnet OK lange halten das Menü in jeder Steuerung; kurz gedrückt geht OK wie bisher an die Seite. Zusätzlich öffnet Zurück lange halten überall das Menü, auch im Lampa-Modus.",
-  "en": "Fixed: after switching to the control mode where keys go to the page, holding OK no longer opened the menu, so there was no way back. Now holding OK opens the menu in every control mode; a short press still goes to the page. Holding Back also opens the menu everywhere, including Lampa mode.",
-  "ru": "Исправлено: после переключения на управление «Кнопки передаются странице» меню больше не открывалось долгим нажатием OK, и вернуться было нельзя. Теперь удержание OK открывает меню при любом управлении, короткое нажатие OK по-прежнему передаётся странице. Кроме того, удержание «Назад» везде открывает меню, в том числе в режиме Lampa."
+  "de": "Die Zeitleiste im Player ist jetzt wählbar. OK zeigt die Knöpfe, Hoch springt auf die Zeitleiste. Dort spulen Links und Rechts zurück und vor: einmal drücken 5 Sekunden, halten immer schneller, das Menü bleibt dabei offen. OK springt sofort an die gewählte Stelle, ohne Spulen schaltet OK Start und Pause. Runter oder Zurück geht wieder zu den Knöpfen. Das gilt für Replay und Archiv, Filme und Serien und für Live-TV mit Archiv oder Zeitpuffer.",
+  "en": "The timeline in the player can now be selected. OK shows the buttons, Up moves to the timeline. There, Left and Right rewind and fast-forward: one press is 5 seconds, holding goes faster and faster, and the menu stays open. OK jumps straight to the chosen spot; without seeking, OK toggles play and pause. Down or Back returns to the buttons. This works for replay and archive, movies and series, and live TV with archive or time-shift buffer.",
+  "ru": "Шкалу времени в плеере теперь можно выбрать. OK показывает кнопки, «вверх» переходит на шкалу. На ней «влево» и «вправо» перематывают назад и вперёд: одно нажатие — 5 секунд, удержание — всё быстрее, меню при этом остаётся открытым. OK сразу переходит в выбранное место, без перемотки OK включает и ставит на паузу. «Вниз» или «Назад» возвращает к кнопкам. Работает для повтора и архива, фильмов и сериалов, а также для прямого эфира с архивом или буфером."
  },
  "android": {
   "size": 2870339,
-  "sha256": "29268df5d5e105b8faefb9aefc19aa006a485e7d5dc3637f4ec39db62bf8118b",
+  "sha256": "ae2eccf5d14f0aed87f479610cc89e189090533e9c2a64cbf2721e4c5798284c",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.23.1/Kinovar-2.23.1.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.24.0/Kinovar-2.24.0.apk"
   ]
  },
  "tizen": {
-  "version": "1.0.3",
-  "size": 1189494,
-  "sha256": "284f8a2985cfa8424af4ddc17534413e1097b473c4ec487d4e9563892df492af",
+  "version": "1.0.4",
+  "size": 1189900,
+  "sha256": "a7948e3e891c4a97ade86a95b14755ef5efba59465c277e50617288fa3229457",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
