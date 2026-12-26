@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Kinovar · Handy</title>
+<style>
+:root{color-scheme:dark;--bg:#16100c;--lack:#2a1d15;--feld:#3a2a1f;--gold:#d8ad55;--text:#f4ecdc;--leise:#bfae92;--rot:#e06a4f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:560px;margin:auto;padding:18px 18px 64px}
+header{display:flex;align-items:center;gap:10px;margin:4px 0 18px}
+header svg{width:34px;height:34px;flex:none}
+header b{font-size:26px;letter-spacing:.01em}
+nav{display:flex;gap:6px;margin-bottom:20px}
+nav button{flex:1;margin:0;padding:12px 6px;background:var(--lack);color:var(--leise);font-weight:600;border-bottom:3px solid transparent}
+nav button.an{color:var(--text);border-bottom-color:var(--gold)}
+section{display:none}section.an{display:block}
+p{color:var(--leise);margin:4px 0 12px}
+label{display:block;margin:16px 0 6px;color:var(--leise)}
+.zeile{display:flex;gap:8px}
+input,textarea{width:100%;font:inherit;padding:14px;background:var(--feld);border:0;border-bottom:3px solid #5a4330;color:inherit;border-radius:6px 6px 0 0}
+textarea{min-height:110px;resize:vertical;word-break:break-all}
+input:focus,textarea:focus{outline:0;border-bottom-color:var(--gold)}
+button{font:inherit;font-weight:700;border:0;border-radius:8px;cursor:pointer}
+.los{display:block;width:100%;margin-top:22px;padding:17px 20px;background:var(--gold);color:#1d140d;font-size:20px}
+.klein{flex:none;padding:0 16px;background:var(--feld);color:var(--text)}
+button:disabled{opacity:.5}
+button:focus-visible{outline:3px solid var(--text);outline-offset:2px}
+#m{position:sticky;top:10px;z-index:2;padding:14px 16px;margin-bottom:16px;border-radius:8px;font-weight:600;background:var(--text);color:#1d140d}
+#m.fehler{background:var(--rot);color:#fff}
+#m:empty{display:none}
+.hinweis{margin-top:28px;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<header><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 8l42 24-42 24z" fill="#d8ad55"/><path d="M14 8l20 24-20 24z" fill="#f0d38c"/></svg><b>Kinovar</b></header>
+<div id="m" role="status" aria-live="polite"></div>
+<div id="ohne" hidden><p data-t="scan"></p></div>
+<div id="mit" hidden>
+<nav id="nav"></nav>
+<section id="s0">
+<form id="f0">
+<label for="url" data-t="url"></label>
+<div class="zeile"><textarea id="url" inputmode="url" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="http://"></textarea></div>
+<button type="button" class="klein" id="paste" data-t="paste" style="margin-top:8px;padding:11px 16px"></button>
+<label for="n" data-t="name"></label><input id="n" autocomplete="off">
+<label for="e" data-t="epg"></label><input id="e" inputmode="url" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="http://">
+<button class="los" data-t="send"></button>
+</form>
+</section>
+<section id="s1">
+<form id="f1">
+<label for="sv" data-t="server"></label><input id="sv" inputmode="url" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="http://server.de:8080">
+<label for="us" data-t="user"></label><input id="us" autocapitalize="off" autocomplete="off" spellcheck="false">
+<label for="pw" data-t="pass"></label><input id="pw" type="password" autocomplete="off">
+<button class="los" data-t="send"></button>
+</form>
+</section>
+<section id="s2">
+<form id="f2">
+<p data-t="texthelp"></p>
+<label for="tx" data-t="text"></label><textarea id="tx" autocomplete="off"></textarea>
+<button class="los" data-t="type"></button>
+</form>
+</section>
+<p class="hinweis" data-t="safe"></p>
+</div>
+</main>
+<script src="siegel.js"></script>
+<script>
+(function () {
+  var T = {
+    de: {tabs: ['Playlist', 'Xtream', 'Text'], url: 'Adresse der Playlist', paste: 'Einfügen', name: 'Name (freiwillig)', epg: 'Programmadresse, XMLTV (freiwillig)', send: 'An den Fernseher senden',
+      server: 'Server', user: 'Benutzername', pass: 'Passwort', text: 'Text', type: 'Text übertragen', texthelp: 'Der Text landet im Eingabefeld, das gerade auf dem Fernseher offen ist, zum Beispiel in der Suche.',
+      busy: 'Wird gesendet …', ok: 'Angekommen. Der Fernseher lädt die Playlist.', okText: 'Angekommen.', sent: 'Gesendet. Der Fernseher hat noch nicht geantwortet. Ist das Fenster „Handy verbinden“ am Fernseher noch offen?',
+      off: 'Keine Verbindung. Hat das Handy Internet?', empty: 'Bitte zuerst etwas eintragen.', noUrl: 'Die Adresse muss mit http:// oder https:// beginnen.',
+      scan: 'Diese Seite öffnest du, indem du den QR-Code am Fernseher scannst: In Kinovar unter Playlist hinzufügen, „Mit dem Handy eingeben“.', noPaste: 'Einfügen geht hier nicht. Lange ins Feld tippen und „Einfügen“ wählen.',
+      safe: 'Die Eingabe geht verschlüsselt an deinen Fernseher. Der Schlüssel steckt nur im QR-Code.'},
+    en: {tabs: ['Playlist', 'Xtream', 'Text'], url: 'Playlist address', paste: 'Paste', name: 'Name (optional)', epg: 'Guide address, XMLTV (optional)', send: 'Send to TV',
+      server: 'Server', user: 'User name', pass: 'Password', text: 'Text', type: 'Send text', texthelp: 'The text goes into the input field that is open on the TV right now, for example the search.',
+      busy: 'Sending …', ok: 'Received. The TV is loading the playlist.', okText: 'Received.', sent: 'Sent. The TV has not answered yet. Is the “Connect phone” window still open on the TV?',
+      off: 'No connection. Does the phone have internet?', empty: 'Please enter something first.', noUrl: 'The address must start with http:// or https://.',
+      scan: 'Open this page by scanning the QR code on the TV: in Kinovar under Add playlist, “Enter with phone”.', noPaste: 'Paste does not work here. Long-press the field and choose Paste.',
+      safe: 'Your input goes to your TV encrypted. The key is only in the QR code.'},
+    ru: {tabs: ['Плейлист', 'Xtream', 'Текст'], url: 'Адрес плейлиста', paste: 'Вставить', name: 'Название (необязательно)', epg: 'Адрес программы, XMLTV (необязательно)', send: 'Отправить на телевизор',
+      server: 'Сервер', user: 'Имя пользователя', pass: 'Пароль', text: 'Текст', type: 'Передать текст', texthelp: 'Текст попадёт в поле ввода, которое сейчас открыто на телевизоре, например в поиск.',
+      busy: 'Отправка …', ok: 'Получено. Телевизор загружает плейлист.', okText: 'Получено.', sent: 'Отправлено. Телевизор ещё не ответил. Окно «Подключить телефон» на телевизоре ещё открыто?',
+      off: 'Нет соединения. Есть ли на телефоне интернет?', empty: 'Сначала что-нибудь введите.', noUrl: 'Адрес должен начинаться с http:// или https://.',
+      scan: 'Эта страница открывается через QR-код на телевизоре: в Kinovar «Добавить плейлист», «Ввести с телефона».', noPaste: 'Здесь вставка не работает. Нажмите на поле и удерживайте, затем «Вставить».',
+      safe: 'Ввод передаётся на ваш телевизор в зашифрованном виде. Ключ есть только в QR-коде.'}
+  };
+  var NTFY = 'https://ntfy.sh', S = window.KvSiegel, q = /[?&]ntfy=(http:\/\/127\.0\.0\.1:\d+)/.exec(location.search);
+  if (q && location.hostname === '127.0.0.1') NTFY = q[1]; // nur für Tests auf diesem Rechner
+  var $ = function (i) { return document.getElementById(i); };
+  /* neuer QR-Code bei noch offener Seite: der Browser ändert nur das Ende der Adresse, darum neu laden */
+  window.addEventListener('hashchange', function () { location.reload(); });
+  var h = (location.hash || '').replace(/^#/, '').split('.'), topic = h[0] || '', key = null, lang = (h[2] || navigator.language || 'de').slice(0, 2);
+  try { if (/^kv[A-Za-z0-9_-]{20,}$/.test(topic) && h[1]) { key = S.unb64(h[1]); if (key.length !== 16) key = null; } } catch (e) { key = null; }
+  var L = T[lang] || (lang === 'uk' ? T.ru : T.de);
+  document.documentElement.lang = T[lang] ? lang : 'de';
+  [].forEach.call(document.querySelectorAll('[data-t]'), function (e) { e.textContent = L[e.getAttribute('data-t')]; });
+  if (!key) { $('ohne').hidden = false; return; }
+  $('mit').hidden = false;
+  function tab(i) { for (var k = 0; k < 3; k++) { $('s' + k).className = k === i ? 'an' : ''; $('nav').children[k].className = k === i ? 'an' : ''; } }
+  L.tabs.forEach(function (x, i) { var b = document.createElement('button'); b.type = 'button'; b.textContent = x; b.onclick = function () { tab(i); }; $('nav').appendChild(b); });
+  tab(0);
+  function say(t, bad) { $('m').textContent = t; $('m').className = bad ? 'fehler' : ''; if (t) scrollTo(0, 0); }
+
+  /* Antwort des Fernsehers abwarten: eigener Kanal mit Endung r */
+  function answer(n, since, okText) {
+    var tries = 0;
+    return new Promise(function (res) {
+      (function poll() {
+        tries++;
+        fetch(NTFY + '/' + topic + 'r/json?poll=1&since=' + since).then(function (r) { return r.text(); }).then(function (txt) {
+          var lines = txt.split('\n');
+          for (var i = 0; i < lines.length; i++) {
+            try { var m = JSON.parse(lines[i]); if (m.event !== 'message') continue; var o = JSON.parse(S.auf(key, m.message) || 'null'); if (o && o.n === n) { res(o.ok ? {ok: true, m: okText} : {ok: false, m: o.m}); return; } } catch (e) { }
+          }
+          if (tries < 8) setTimeout(poll, 2500); else res({ok: true, m: L.sent});
+        }).catch(function () { if (tries < 8) setTimeout(poll, 2500); else res({ok: true, m: L.sent}); });
+      })();
+    });
+  }
+  function send(o, form, okText) {
+    var b = form.querySelector('.los'); b.disabled = true; say(L.busy);
+    o.n = S.b64(S.rand(9));
+    var body = S.zu(key, JSON.stringify(o)), since = Math.floor(Date.now() / 1000) - 5;
+    var post = function (mode) { return fetch(NTFY + '/' + topic, {method: 'POST', body: body, mode: mode}); };
+    post('cors').catch(function () { return post('no-cors'); }).then(function () { return answer(o.n, since, okText); }, function () { return {ok: false, m: L.off}; })
+      .then(function (r) { say(r.m, !r.ok); b.disabled = false; });
+  }
+  $('paste').onclick = function () {
+    if (!navigator.clipboard || !navigator.clipboard.readText) { say(L.noPaste, true); return; }
+    navigator.clipboard.readText().then(function (t) { $('url').value = (t || '').trim(); }, function () { say(L.noPaste, true); });
+  };
+  $('f0').onsubmit = function (e) {
+    e.preventDefault();
+    var u = $('url').value.replace(/\s+/g, '');
+    if (!u) { say(L.empty, true); return; }
+    if (!/^https?:\/\//i.test(u)) { say(L.noUrl, true); return; }
+    send({a: 'add', url: u, name: $('n').value.trim(), epg: $('e').value.trim()}, this, L.ok);
+  };
+  $('f1').onsubmit = function (e) {
+    e.preventDefault();
+    var s = $('sv').value.trim().replace(/\/+$/, '');
+    if (!s || !$('us').value.trim()) { say(L.empty, true); return; }
+    if (!/^https?:/i.test(s)) s = 'http://' + s;
+    send({a: 'add', kind: 'xtream', url: s + '/get.php?username=' + encodeURIComponent($('us').value.trim()) + '&password=' + encodeURIComponent($('pw').value) + '&type=m3u_plus&output=ts', name: s.replace(/^https?:\/\/|[:\/].*$/g, '')}, this, L.ok);
+  };
+  $('f2').onsubmit = function (e) {
+    e.preventDefault();
+    if (!$('tx').value) { say(L.empty, true); return; }
+    send({a: 'text', v: $('tx').value}, this, L.okText);
+  };
+})();
+</script>
+</body>
+</html>

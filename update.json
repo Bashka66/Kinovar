@@ -16,9 +16,9 @@
   ]
  },
  "tizen": {
-  "version": "1.0.6",
-  "size": 1200342,
-  "sha256": "ea43f7264b065e6653c28111fc50eb732f10af7663fd8a9792231a1d943ad95a",
+  "version": "1.0.7",
+  "size": 1205345,
+  "sha256": "873657d7ed0171b2ff3085902c90f6138b5a6f082bc4c1704949a40d19007323",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
