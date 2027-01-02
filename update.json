@@ -1,6 +1,6 @@
 {
- "version": "2.24.1",
- "code": 40,
+ "version": "2.25.0",
+ "code": 41,
  "notes": {
   "de": "Spulen im Replay und im Live-TV: Der Balken läuft jetzt sofort mit und zeigt schon beim Drücken und Halten die angepeilte Stelle und Uhrzeit, nicht erst nach dem Sprung. Nach dem Loslassen springt Kinovar von selbst dorthin, ohne Bestätigen. Außerdem lässt sich auch während eines Replays umschalten: Hoch und Runter wechseln den Sender, OK lange halten zeigt die Senderliste.",
   "en": "Seeking in replay and live TV: the bar now moves right away and shows the target spot and time while you press and hold, not only after the jump. When you let go, Kinovar jumps there by itself, no confirmation needed. You can also switch channels during a replay: Up and Down change the channel, holding OK shows the channel list.",
@@ -8,11 +8,11 @@
  },
  "android": {
   "size": 2870339,
-  "sha256": "dcfd3b4518187b5c01aed37fee950d5a1397bc24a12465b5a4d21ed42630b45e",
+  "sha256": "0f0cdcb7c1722199641397d7fba3e678c97227d61e0aa0ceb3d329a0a70c0cf1",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.24.1/Kinovar-2.24.1.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.25.0/Kinovar-2.25.0.apk"
   ]
  },
  "tizen": {
