@@ -16,7 +16,7 @@
   "epg": false,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 55
  },
  {
@@ -36,8 +36,8 @@
   "epg": false,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2027-01-01",
-  "ok": 35
+  "geprueft": "2027-01-02",
+  "ok": 40
  },
  {
   "id": "de-radio",
@@ -52,7 +52,7 @@
   "epg": false,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 95
  },
  {
@@ -68,12 +68,12 @@
    "ru": "С телепрограммой"
   },
   "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
-  "count": 2202,
+  "count": 2203,
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2027-01-01",
-  "ok": 70
+  "geprueft": "2027-01-02",
+  "ok": 45
  },
  {
   "id": "ft-zz_documentaries_en",
@@ -88,7 +88,7 @@
   "epg": true,
   "lang": "en",
   "land": "",
-  "geprueft": "2027-01-01"
+  "geprueft": "2027-01-02"
  },
  {
   "id": "ft-zz_movies",
@@ -103,7 +103,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 90
  },
  {
@@ -119,7 +119,7 @@
   "epg": true,
   "lang": "en",
   "land": "",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 35
  },
  {
@@ -135,7 +135,7 @@
   "epg": true,
   "lang": "",
   "land": "AL",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 53
  },
  {
@@ -151,7 +151,7 @@
   "epg": true,
   "lang": "",
   "land": "AR",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 15
  },
  {
@@ -167,7 +167,7 @@
   "epg": true,
   "lang": "ru",
   "land": "AZ",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 30
  },
  {
@@ -183,7 +183,7 @@
   "epg": true,
   "lang": "en",
   "land": "AU",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 82
  },
  {
@@ -199,7 +199,7 @@
   "epg": true,
   "lang": "",
   "land": "BE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 11
  },
  {
@@ -215,8 +215,8 @@
   "epg": true,
   "lang": "",
   "land": "BA",
-  "geprueft": "2027-01-01",
-  "ok": 56
+  "geprueft": "2027-01-02",
+  "ok": 67
  },
  {
   "id": "ft-brazil",
@@ -231,7 +231,7 @@
   "epg": true,
   "lang": "",
   "land": "BR",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 55
  },
  {
@@ -247,7 +247,7 @@
   "epg": true,
   "lang": "",
   "land": "BG",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 86
  },
  {
@@ -263,7 +263,7 @@
   "epg": true,
   "lang": "",
   "land": "CL",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 65
  },
  {
@@ -279,7 +279,7 @@
   "epg": true,
   "lang": "",
   "land": "CN",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 95
  },
  {
@@ -295,7 +295,7 @@
   "epg": true,
   "lang": "",
   "land": "CR",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 43
  },
  {
@@ -311,7 +311,7 @@
   "epg": true,
   "lang": "de",
   "land": "DE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 62
  },
  {
@@ -327,8 +327,8 @@
   "epg": true,
   "lang": "",
   "land": "DK",
-  "geprueft": "2027-01-01",
-  "ok": 89
+  "geprueft": "2027-01-02",
+  "ok": 44
  },
  {
   "id": "ft-estonia",
@@ -343,7 +343,7 @@
   "epg": true,
   "lang": "ru",
   "land": "EE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 100
  },
  {
@@ -359,8 +359,8 @@
   "epg": true,
   "lang": "",
   "land": "FI",
-  "geprueft": "2027-01-01",
-  "ok": 80
+  "geprueft": "2027-01-02",
+  "ok": 75
  },
  {
   "id": "ft-france",
@@ -375,7 +375,7 @@
   "epg": true,
   "lang": "",
   "land": "FR",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 25
  },
  {
@@ -391,7 +391,7 @@
   "epg": true,
   "lang": "ru",
   "land": "GE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 40
  },
  {
@@ -407,8 +407,24 @@
   "epg": true,
   "lang": "",
   "land": "GR",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 85
+ },
+ {
+  "id": "ft-hong_kong",
+  "name": {
+   "de": "Hongkong",
+   "en": "Hong Kong",
+   "ru": "Гонконг"
+  },
+  "info": {},
+  "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_hong_kong.m3u8",
+  "count": 5,
+  "epg": true,
+  "lang": "",
+  "land": "HK",
+  "geprueft": "2027-01-02",
+  "ok": 25
  },
  {
   "id": "ft-india",
@@ -423,7 +439,7 @@
   "epg": true,
   "lang": "",
   "land": "IN",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 25
  },
  {
@@ -439,7 +455,7 @@
   "epg": true,
   "lang": "",
   "land": "IQ",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 53
  },
  {
@@ -455,7 +471,7 @@
   "epg": true,
   "lang": "",
   "land": "IR",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 95
  },
  {
@@ -471,7 +487,7 @@
   "epg": true,
   "lang": "en",
   "land": "IE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 94
  },
  {
@@ -487,7 +503,7 @@
   "epg": true,
   "lang": "",
   "land": "IS",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 67
  },
  {
@@ -503,7 +519,7 @@
   "epg": true,
   "lang": "",
   "land": "IL",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 50
  },
  {
@@ -515,12 +531,12 @@
   },
   "info": {},
   "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_italy.m3u8",
-  "count": 440,
+  "count": 441,
   "epg": true,
   "lang": "",
   "land": "IT",
-  "geprueft": "2027-01-01",
-  "ok": 60
+  "geprueft": "2027-01-02",
+  "ok": 55
  },
  {
   "id": "ft-canada",
@@ -535,7 +551,7 @@
   "epg": true,
   "lang": "en",
   "land": "CA",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 41
  },
  {
@@ -551,7 +567,7 @@
   "epg": true,
   "lang": "ru",
   "land": "KZ",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 67
  },
  {
@@ -567,7 +583,7 @@
   "epg": true,
   "lang": "",
   "land": "QA",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 67
  },
  {
@@ -583,7 +599,7 @@
   "epg": true,
   "lang": "",
   "land": "KE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 20
  },
  {
@@ -599,8 +615,8 @@
   "epg": true,
   "lang": "",
   "land": "KP",
-  "geprueft": "2027-01-01",
-  "ok": 60
+  "geprueft": "2027-01-02",
+  "ok": 55
  },
  {
   "id": "ft-north_korea",
@@ -615,7 +631,7 @@
   "epg": true,
   "lang": "",
   "land": "KP",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 33
  },
  {
@@ -631,8 +647,8 @@
   "epg": true,
   "lang": "",
   "land": "HR",
-  "geprueft": "2027-01-01",
-  "ok": 44
+  "geprueft": "2027-01-02",
+  "ok": 56
  },
  {
   "id": "ft-latvia",
@@ -647,7 +663,7 @@
   "epg": true,
   "lang": "ru",
   "land": "LV",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 25
  },
  {
@@ -663,8 +679,8 @@
   "epg": true,
   "lang": "",
   "land": "LB",
-  "geprueft": "2027-01-01",
-  "ok": 80
+  "geprueft": "2027-01-02",
+  "ok": 73
  },
  {
   "id": "ft-lithuania",
@@ -679,7 +695,7 @@
   "epg": true,
   "lang": "",
   "land": "LT",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 30
  },
  {
@@ -695,7 +711,7 @@
   "epg": true,
   "lang": "de",
   "land": "LU",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 67
  },
  {
@@ -711,7 +727,7 @@
   "epg": true,
   "lang": "",
   "land": "MT",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 67
  },
  {
@@ -727,7 +743,7 @@
   "epg": true,
   "lang": "",
   "land": "MX",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 57
  },
  {
@@ -743,7 +759,7 @@
   "epg": true,
   "lang": "ru",
   "land": "MD",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 80
  },
  {
@@ -759,7 +775,7 @@
   "epg": true,
   "lang": "",
   "land": "MN",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 95
  },
  {
@@ -775,7 +791,7 @@
   "epg": true,
   "lang": "",
   "land": "ME",
-  "geprueft": "2027-01-01"
+  "geprueft": "2027-01-02"
  },
  {
   "id": "ft-netherlands",
@@ -790,7 +806,7 @@
   "epg": true,
   "lang": "",
   "land": "NL",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 100
  },
  {
@@ -806,8 +822,8 @@
   "epg": true,
   "lang": "",
   "land": "NG",
-  "geprueft": "2027-01-01",
-  "ok": 50
+  "geprueft": "2027-01-02",
+  "ok": 58
  },
  {
   "id": "ft-north_macedonia",
@@ -822,7 +838,7 @@
   "epg": true,
   "lang": "",
   "land": "MK",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 30
  },
  {
@@ -838,7 +854,7 @@
   "epg": true,
   "lang": "",
   "land": "NO",
-  "geprueft": "2027-01-01"
+  "geprueft": "2027-01-02"
  },
  {
   "id": "ft-peru",
@@ -853,7 +869,7 @@
   "epg": true,
   "lang": "",
   "land": "PE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 71
  },
  {
@@ -869,7 +885,7 @@
   "epg": true,
   "lang": "",
   "land": "PL",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 55
  },
  {
@@ -885,7 +901,7 @@
   "epg": true,
   "lang": "",
   "land": "PT",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 21
  },
  {
@@ -901,7 +917,7 @@
   "epg": true,
   "lang": "",
   "land": "RO",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 75
  },
  {
@@ -917,7 +933,7 @@
   "epg": true,
   "lang": "",
   "land": "SA",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 43
  },
  {
@@ -933,7 +949,7 @@
   "epg": true,
   "lang": "",
   "land": "SE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 50
  },
  {
@@ -949,7 +965,7 @@
   "epg": true,
   "lang": "de",
   "land": "CH",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 33
  },
  {
@@ -965,7 +981,7 @@
   "epg": true,
   "lang": "",
   "land": "RS",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 86
  },
  {
@@ -981,8 +997,8 @@
   "epg": true,
   "lang": "",
   "land": "SK",
-  "geprueft": "2027-01-01",
-  "ok": 88
+  "geprueft": "2027-01-02",
+  "ok": 100
  },
  {
   "id": "ft-somalia",
@@ -997,7 +1013,7 @@
   "epg": true,
   "lang": "",
   "land": "SO",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 21
  },
  {
@@ -1013,7 +1029,7 @@
   "epg": true,
   "lang": "",
   "land": "ES",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 50
  },
  {
@@ -1029,8 +1045,8 @@
   "epg": true,
   "lang": "",
   "land": "CZ",
-  "geprueft": "2027-01-01",
-  "ok": 70
+  "geprueft": "2027-01-02",
+  "ok": 65
  },
  {
   "id": "ft-turkmenistan",
@@ -1045,7 +1061,7 @@
   "epg": true,
   "lang": "",
   "land": "TM",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 100
  },
  {
@@ -1061,7 +1077,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 85
  },
  {
@@ -1077,7 +1093,7 @@
   "epg": true,
   "lang": "",
   "land": "UA",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 60
  },
  {
@@ -1093,7 +1109,7 @@
   "epg": true,
   "lang": "",
   "land": "HU",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 60
  },
  {
@@ -1109,7 +1125,7 @@
   "epg": true,
   "lang": "",
   "land": "VE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 67
  },
  {
@@ -1125,7 +1141,7 @@
   "epg": true,
   "lang": "",
   "land": "AE",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 35
  },
  {
@@ -1141,7 +1157,7 @@
   "epg": true,
   "lang": "en",
   "land": "US",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 75
  },
  {
@@ -1157,8 +1173,8 @@
   "epg": true,
   "lang": "en",
   "land": "GB",
-  "geprueft": "2027-01-01",
-  "ok": 80
+  "geprueft": "2027-01-02",
+  "ok": 85
  },
  {
   "id": "ft-cyprus",
@@ -1173,7 +1189,7 @@
   "epg": true,
   "lang": "",
   "land": "CY",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 29
  },
  {
@@ -1189,7 +1205,7 @@
   "epg": true,
   "lang": "",
   "land": "EG",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 75
  },
  {
@@ -1205,8 +1221,8 @@
   "epg": true,
   "lang": "de",
   "land": "AT",
-  "geprueft": "2027-01-01",
-  "ok": 80
+  "geprueft": "2027-01-02",
+  "ok": 40
  },
  {
   "id": "ft-japan",
@@ -1221,7 +1237,7 @@
   "epg": true,
   "lang": "",
   "land": "",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "ok": 67
  }
 ]
