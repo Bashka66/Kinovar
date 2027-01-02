@@ -1,24 +1,24 @@
 {
- "version": "2.25.0",
- "code": 41,
+ "version": "2.26.0",
+ "code": 42,
  "notes": {
   "de": "Spulen im Replay und im Live-TV: Der Balken läuft jetzt sofort mit und zeigt schon beim Drücken und Halten die angepeilte Stelle und Uhrzeit, nicht erst nach dem Sprung. Nach dem Loslassen springt Kinovar von selbst dorthin, ohne Bestätigen. Außerdem lässt sich auch während eines Replays umschalten: Hoch und Runter wechseln den Sender, OK lange halten zeigt die Senderliste.",
   "en": "Seeking in replay and live TV: the bar now moves right away and shows the target spot and time while you press and hold, not only after the jump. When you let go, Kinovar jumps there by itself, no confirmation needed. You can also switch channels during a replay: Up and Down change the channel, holding OK shows the channel list.",
   "ru": "Перемотка в повторе и прямом эфире: шкала теперь сразу движется и уже при нажатии и удержании показывает нужное место и время, а не только после перехода. Когда кнопку отпускают, Kinovar сам переходит туда, подтверждать не нужно. Кроме того, во время повтора можно переключать каналы: «вверх» и «вниз» меняют канал, удержание OK показывает список каналов."
  },
  "android": {
-  "size": 2870339,
-  "sha256": "0f0cdcb7c1722199641397d7fba3e678c97227d61e0aa0ceb3d329a0a70c0cf1",
+  "size": 2882627,
+  "sha256": "612b008bcd656b075a59ffb306063610b206f04598e3885c7e15ba53b4bb6584",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar.apk",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar.apk",
-   "https://github.com/Bashka66/Kinovar/releases/download/v2.25.0/Kinovar-2.25.0.apk"
+   "https://github.com/Bashka66/Kinovar/releases/download/v2.26.0/Kinovar-2.26.0.apk"
   ]
  },
  "tizen": {
-  "version": "1.0.7",
-  "size": 1205345,
-  "sha256": "873657d7ed0171b2ff3085902c90f6138b5a6f082bc4c1704949a40d19007323",
+  "version": "1.0.8",
+  "size": 1212398,
+  "sha256": "7c512e2cd1cfd42e42608f2efd5e016cf009e96d28d115afdff38c96d6694b33",
   "urls": [
    "https://raw.githubusercontent.com/Bashka66/Kinovar/HEAD/Kinovar-Samsung.wgt",
    "https://cdn.jsdelivr.net/gh/Bashka66/Kinovar@HEAD/Kinovar-Samsung.wgt"
